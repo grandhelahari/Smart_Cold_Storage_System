@@ -1,0 +1,1806 @@
+owner_id,room_code,room_name,recorded_at,temperature_c,humidity_pct,source_type,scenario
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 15:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 16:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 17:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 18:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 19:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 20:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 21:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 22:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-18 23:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 00:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 01:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 02:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 03:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 04:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 05:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 06:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 07:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 08:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 09:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 10:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 11:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 12:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 13:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 14:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 15:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 16:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 17:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 18:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 19:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 20:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 21:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 22:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-19 23:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 00:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 01:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 02:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 03:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 04:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 05:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 06:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 07:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 08:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 09:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 10:00:00,10.58,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 11:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 12:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 13:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 14:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 15:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 16:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 17:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 18:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 19:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 20:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 21:00:00,10.82,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 22:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-20 23:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 00:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 01:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 02:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 03:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 04:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 05:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 06:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 07:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 08:00:00,10.58,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 09:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 10:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 11:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 12:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 13:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 14:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 15:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 16:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 17:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 18:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 19:00:00,10.82,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 20:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 21:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 22:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-21 23:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 00:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 01:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 02:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 03:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 04:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 05:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 06:00:00,10.58,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 07:00:00,10.7,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 08:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 09:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 10:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 11:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 12:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 13:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 14:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 15:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 16:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 17:00:00,10.82,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 18:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 19:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 20:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 21:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 22:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-22 23:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 00:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 01:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 02:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 03:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 04:00:00,10.58,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 05:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 06:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 07:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 08:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 09:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 10:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 11:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 12:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 13:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 14:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 15:00:00,10.82,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 16:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 17:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 18:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 19:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 20:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 21:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 22:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-23 23:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 00:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 01:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 02:00:00,10.58,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 03:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 04:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 05:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 06:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 07:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 08:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 09:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 10:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 11:00:00,11.04,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 12:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 13:00:00,10.82,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 14:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 15:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 16:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 17:00:00,10.36,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 18:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 19:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 20:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 21:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 22:00:00,10.37,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-24 23:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 00:00:00,10.58,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 01:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 02:00:00,10.83,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 03:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 04:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 05:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 06:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 07:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 08:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 09:00:00,11.03,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 10:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 11:00:00,10.82,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 12:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 13:00:00,10.57,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 14:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 15:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 16:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 17:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 18:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 19:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 20:00:00,10.37,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 21:00:00,10.46,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 22:00:00,10.58,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-25 23:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 00:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 01:00:00,10.95,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 02:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 03:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 04:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 05:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 06:00:00,11.11,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 07:00:00,11.03,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 08:00:00,10.94,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 09:00:00,10.82,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 10:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 11:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 12:00:00,10.45,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 13:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 14:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 15:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 16:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 17:00:00,10.29,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 18:00:00,10.37,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 19:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 20:00:00,10.58,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 21:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 22:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-26 23:00:00,10.95,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 00:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 01:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 02:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 03:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 04:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 05:00:00,11.03,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 06:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 07:00:00,10.82,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 08:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 09:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 10:00:00,10.45,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 11:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 12:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 13:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 14:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 15:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 16:00:00,10.37,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 17:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 18:00:00,10.58,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 19:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 20:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 21:00:00,10.95,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 22:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-27 23:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 00:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 01:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 02:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 03:00:00,11.03,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 04:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 05:00:00,10.82,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 06:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 07:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 08:00:00,10.45,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 09:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 10:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 11:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 12:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 13:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 14:00:00,10.37,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 15:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 16:00:00,10.59,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 17:00:00,10.71,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 18:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 19:00:00,10.95,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 20:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 21:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 22:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-28 23:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 00:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 01:00:00,11.03,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 02:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 03:00:00,10.81,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 04:00:00,10.69,84.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 05:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 06:00:00,10.45,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 07:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 08:00:00,10.29,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 09:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 10:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 11:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 12:00:00,10.37,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 13:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 14:00:00,10.59,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 15:00:00,10.71,84.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 16:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 17:00:00,10.95,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 18:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 19:00:00,11.11,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 20:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 21:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 22:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-29 23:00:00,11.03,85.7,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 00:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 01:00:00,10.81,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 02:00:00,10.69,84.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 03:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 04:00:00,10.44,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 05:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 06:00:00,10.28,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 07:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 08:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 09:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 10:00:00,10.37,83.3,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 11:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 12:00:00,10.59,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 13:00:00,10.71,84.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 14:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 15:00:00,10.96,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 16:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 17:00:00,11.12,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 18:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 19:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 20:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 21:00:00,11.03,85.7,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 22:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-30 23:00:00,10.81,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 00:00:00,10.68,84.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 01:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 02:00:00,10.44,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 03:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 04:00:00,10.28,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 05:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 06:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 07:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 08:00:00,10.37,83.3,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 09:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 10:00:00,10.59,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 11:00:00,10.72,84.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 12:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 13:00:00,10.96,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 14:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 15:00:00,11.12,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 16:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 17:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 18:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 19:00:00,11.03,85.7,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 20:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 21:00:00,10.81,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 22:00:00,10.68,84.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2026-12-31 23:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 00:00:00,10.44,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 01:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 02:00:00,10.28,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 03:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 04:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 05:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 06:00:00,10.37,83.3,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 07:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 08:00:00,10.59,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 09:00:00,10.72,84.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 10:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 11:00:00,10.96,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 12:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 13:00:00,11.12,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 14:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 15:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 16:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 17:00:00,11.03,85.7,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 18:00:00,10.93,85.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 19:00:00,10.81,84.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 20:00:00,10.68,84.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 21:00:00,10.56,84.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 22:00:00,10.44,83.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-01 23:00:00,10.35,83.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 00:00:00,10.28,82.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 01:00:00,10.25,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 02:00:00,10.26,82.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 03:00:00,10.3,83.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 04:00:00,10.37,83.3,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 05:00:00,10.47,83.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 06:00:00,10.59,84.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 07:00:00,10.72,84.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 08:00:00,10.84,85.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 09:00:00,10.96,85.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 10:00:00,11.05,85.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 11:00:00,11.12,86.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 12:00:00,11.15,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 13:00:00,11.14,86.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 14:00:00,11.1,86.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-01,Dairy & Produce Chiller,2027-01-02 15:00:00,11.03,85.7,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 15:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 16:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 17:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 18:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 19:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 20:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 21:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 22:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-18 23:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 00:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 01:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 02:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 03:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 04:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 05:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 06:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 07:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 08:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 09:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 10:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 11:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 12:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 13:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 14:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 15:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 16:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 17:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 18:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 19:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 20:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 21:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 22:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-19 23:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 00:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 01:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 02:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 03:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 04:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 05:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 06:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 07:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 08:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 09:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 10:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 11:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 12:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 13:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 14:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 15:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 16:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 17:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 18:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 19:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 20:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 21:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 22:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-20 23:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 00:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 01:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 02:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 03:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 04:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 05:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 06:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 07:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 08:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 09:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 10:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 11:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 12:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 13:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 14:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 15:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 16:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 17:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 18:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 19:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 20:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 21:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 22:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-21 23:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 00:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 01:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 02:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 03:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 04:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 05:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 06:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 07:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 08:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 09:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 10:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 11:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 12:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 13:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 14:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 15:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 16:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 17:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 18:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 19:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 20:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 21:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 22:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-22 23:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 00:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 01:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 02:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 03:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 04:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 05:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 06:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 07:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 08:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 09:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 10:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 11:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 12:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 13:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 14:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 15:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 16:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 17:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 18:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 19:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 20:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 21:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 22:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-23 23:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 00:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 01:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 02:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 03:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 04:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 05:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 06:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 07:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 08:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 09:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 10:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 11:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 12:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 13:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 14:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 15:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 16:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 17:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 18:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 19:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 20:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 21:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 22:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-24 23:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 00:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 01:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 02:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 03:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 04:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 05:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 06:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 07:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 08:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 09:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 10:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 11:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 12:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 13:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 14:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 15:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 16:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 17:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 18:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 19:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 20:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 21:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 22:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-25 23:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 00:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 01:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 02:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 03:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 04:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 05:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 06:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 07:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 08:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 09:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 10:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 11:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 12:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 13:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 14:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 15:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 16:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 17:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 18:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 19:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 20:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 21:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 22:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-26 23:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 00:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 01:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 02:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 03:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 04:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 05:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 06:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 07:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 08:00:00,0.5,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 09:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 10:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 11:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 12:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 13:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 14:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 15:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 16:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 17:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 18:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 19:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 20:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 21:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 22:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-27 23:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 00:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 01:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 02:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 03:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 04:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 05:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 06:00:00,0.49,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 07:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 08:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 09:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 10:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 11:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 12:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 13:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 14:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 15:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 16:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 17:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 18:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 19:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 20:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 21:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 22:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-28 23:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 00:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 01:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 02:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 03:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 04:00:00,0.49,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 05:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 06:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 07:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 08:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 09:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 10:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 11:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 12:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 13:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 14:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 15:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 16:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 17:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 18:00:00,0.66,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 19:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 20:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 21:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 22:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-29 23:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 00:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 01:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 02:00:00,0.49,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 03:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 04:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 05:00:00,0.34,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 06:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 07:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 08:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 09:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 10:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 11:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 12:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 13:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 14:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 15:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 16:00:00,0.66,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 17:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 18:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 19:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 20:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 21:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 22:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-30 23:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 00:00:00,0.49,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 01:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 02:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 03:00:00,0.34,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 04:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 05:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 06:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 07:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 08:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 09:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 10:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 11:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 12:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 13:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 14:00:00,0.66,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 15:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 16:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 17:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 18:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 19:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 20:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 21:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 22:00:00,0.49,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2026-12-31 23:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 00:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 01:00:00,0.34,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 02:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 03:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 04:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 05:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 06:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 07:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 08:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 09:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 10:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 11:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 12:00:00,0.66,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 13:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 14:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 15:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 16:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 17:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 18:00:00,0.6,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 19:00:00,0.55,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 20:00:00,0.49,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 21:00:00,0.44,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 22:00:00,0.39,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-01 23:00:00,0.34,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 00:00:00,0.31,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 01:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 02:00:00,0.3,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 03:00:00,0.32,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 04:00:00,0.35,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 05:00:00,0.4,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 06:00:00,0.45,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 07:00:00,0.51,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 08:00:00,0.56,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 09:00:00,0.61,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 10:00:00,0.66,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 11:00:00,0.69,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 12:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 13:00:00,0.7,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 14:00:00,0.68,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-02,Meat & Fish Cold Room,2027-01-02 15:00:00,0.65,90.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 15:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 16:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 17:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 18:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 19:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 20:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 21:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 22:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-18 23:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 00:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 01:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 02:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 03:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 04:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 05:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 06:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 07:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 08:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 09:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 10:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 11:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 12:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 13:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 14:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 15:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 16:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 17:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 18:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 19:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 20:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 21:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 22:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-19 23:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 00:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 01:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 02:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 03:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 04:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 05:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 06:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 07:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 08:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 09:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 10:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 11:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 12:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 13:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 14:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 15:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 16:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 17:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 18:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 19:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 20:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 21:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 22:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-20 23:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 00:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 01:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 02:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 03:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 04:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 05:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 06:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 07:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 08:00:00,4.1,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 09:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 10:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 11:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 12:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 13:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 14:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 15:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 16:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 17:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 18:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 19:00:00,4.3,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 20:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 21:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 22:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-21 23:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 00:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 01:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 02:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 03:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 04:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 05:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 06:00:00,4.1,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 07:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 08:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 09:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 10:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 11:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 12:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 13:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 14:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 15:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 16:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 17:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 18:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 19:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 20:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 21:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 22:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-22 23:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 00:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 01:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 02:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 03:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 04:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 05:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 06:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 07:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 08:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 09:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 10:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 11:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 12:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 13:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 14:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 15:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 16:00:00,4.2,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 17:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 18:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 19:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 20:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 21:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 22:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-23 23:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 00:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 01:00:00,4.02,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 02:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 03:00:00,4.21,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 04:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 05:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 06:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 07:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 08:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 09:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 10:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 11:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 12:00:00,4.38,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 13:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 14:00:00,4.19,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 15:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 16:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 17:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 18:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 19:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 20:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 21:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 22:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-24 23:00:00,4.02,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 00:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 01:00:00,4.21,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 02:00:00,4.3,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 03:00:00,4.39,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 04:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 05:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 06:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 07:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 08:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 09:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 10:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 11:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 12:00:00,4.19,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 13:00:00,4.1,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 14:00:00,4.01,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 15:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 16:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 17:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 18:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 19:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 20:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 21:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 22:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-25 23:00:00,4.21,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 00:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 01:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 02:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 03:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 04:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 05:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 06:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 07:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 08:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 09:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 10:00:00,4.19,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 11:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 12:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 13:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 14:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 15:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 16:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 17:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 18:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 19:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 20:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 21:00:00,4.21,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 22:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-26 23:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 00:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 01:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 02:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 03:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 04:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 05:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 06:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 07:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 08:00:00,4.19,60.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 09:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 10:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 11:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 12:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 13:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 14:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 15:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 16:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 17:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 18:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 19:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 20:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 21:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 22:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-27 23:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 00:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 01:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 02:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 03:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 04:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 05:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 06:00:00,4.19,59.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 07:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 08:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 09:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 10:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 11:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 12:00:00,3.86,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 13:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 14:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 15:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 16:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 17:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 18:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 19:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 20:00:00,4.47,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 21:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 22:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-28 23:00:00,4.54,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 00:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 01:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 02:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 03:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 04:00:00,4.19,59.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 05:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 06:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 07:00:00,3.93,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 08:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 09:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 10:00:00,3.86,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 11:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 12:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 13:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 14:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 15:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 16:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 17:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 18:00:00,4.47,61.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 19:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 20:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 21:00:00,4.54,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 22:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-29 23:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 00:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 01:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 02:00:00,4.19,59.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 03:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 04:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 05:00:00,3.93,58.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 06:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 07:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 08:00:00,3.86,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 09:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 10:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 11:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 12:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 13:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 14:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 15:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 16:00:00,4.47,61.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 17:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 18:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 19:00:00,4.54,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 20:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 21:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 22:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-30 23:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 00:00:00,4.19,59.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 01:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 02:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 03:00:00,3.93,58.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 04:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 05:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 06:00:00,3.86,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 07:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 08:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 09:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 10:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 11:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 12:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 13:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 14:00:00,4.47,61.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 15:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 16:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 17:00:00,4.54,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 18:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 19:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 20:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 21:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 22:00:00,4.19,59.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2026-12-31 23:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 00:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 01:00:00,3.93,58.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 02:00:00,3.88,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 03:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 04:00:00,3.86,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 05:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 06:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 07:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 08:00:00,4.11,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 09:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 10:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 11:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 12:00:00,4.47,61.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 13:00:00,4.52,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 14:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 15:00:00,4.54,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 16:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 17:00:00,4.46,61.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 18:00:00,4.38,61.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 19:00:00,4.29,60.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 20:00:00,4.19,59.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 21:00:00,4.09,59.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 22:00:00,4.0,58.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-01 23:00:00,3.93,58.4,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 00:00:00,3.88,58.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 01:00:00,3.85,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 02:00:00,3.86,58.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 03:00:00,3.89,58.2,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 04:00:00,3.94,58.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 05:00:00,4.02,59.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 06:00:00,4.12,59.5,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 07:00:00,4.21,60.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 08:00:00,4.31,60.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 09:00:00,4.4,61.1,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 10:00:00,4.47,61.6,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 11:00:00,4.52,61.9,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 12:00:00,4.55,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 13:00:00,4.54,62.0,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 14:00:00,4.51,61.8,simulated,Upcoming 15-day realistic horizon
+1,DEMO-03,Bakery Cooler,2027-01-02 15:00:00,4.45,61.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 15:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 16:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 17:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 18:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 19:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 20:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 21:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 22:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-18 23:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 00:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 01:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 02:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 03:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 04:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 05:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 06:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 07:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 08:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 09:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 10:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 11:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 12:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 13:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 14:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 15:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 16:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 17:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 18:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 19:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 20:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 21:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 22:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-19 23:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 00:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 01:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 02:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 03:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 04:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 05:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 06:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 07:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 08:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 09:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 10:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 11:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 12:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 13:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 14:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 15:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 16:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 17:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 18:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 19:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 20:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 21:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 22:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-20 23:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 00:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 01:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 02:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 03:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 04:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 05:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 06:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 07:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 08:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 09:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 10:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 11:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 12:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 13:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 14:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 15:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 16:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 17:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 18:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 19:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 20:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 21:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 22:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-21 23:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 00:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 01:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 02:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 03:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 04:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 05:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 06:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 07:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 08:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 09:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 10:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 11:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 12:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 13:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 14:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 15:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 16:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 17:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 18:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 19:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 20:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 21:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 22:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-22 23:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 00:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 01:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 02:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 03:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 04:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 05:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 06:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 07:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 08:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 09:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 10:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 11:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 12:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 13:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 14:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 15:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 16:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 17:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 18:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 19:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 20:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 21:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 22:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-23 23:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 00:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 01:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 02:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 03:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 04:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 05:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 06:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 07:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 08:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 09:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 10:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 11:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 12:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 13:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 14:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 15:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 16:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 17:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 18:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 19:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 20:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 21:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 22:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-24 23:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 00:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 01:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 02:00:00,2.56,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 03:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 04:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 05:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 06:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 07:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 08:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 09:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 10:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 11:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 12:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 13:00:00,2.44,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 14:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 15:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 16:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 17:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 18:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 19:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 20:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 21:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 22:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-25 23:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 00:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 01:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 02:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 03:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 04:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 05:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 06:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 07:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 08:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 09:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 10:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 11:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 12:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 13:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 14:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 15:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 16:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 17:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 18:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 19:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 20:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 21:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 22:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-26 23:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 00:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 01:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 02:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 03:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 04:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 05:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 06:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 07:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 08:00:00,2.5,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 09:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 10:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 11:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 12:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 13:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 14:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 15:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 16:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 17:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 18:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 19:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 20:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 21:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 22:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-27 23:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 00:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 01:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 02:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 03:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 04:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 05:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 06:00:00,2.49,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 07:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 08:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 09:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 10:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 11:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 12:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 13:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 14:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 15:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 16:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 17:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 18:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 19:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 20:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 21:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 22:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-28 23:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 00:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 01:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 02:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 03:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 04:00:00,2.49,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 05:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 06:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 07:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 08:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 09:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 10:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 11:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 12:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 13:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 14:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 15:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 16:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 17:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 18:00:00,2.66,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 19:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 20:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 21:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 22:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-29 23:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 00:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 01:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 02:00:00,2.49,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 03:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 04:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 05:00:00,2.34,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 06:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 07:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 08:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 09:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 10:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 11:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 12:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 13:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 14:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 15:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 16:00:00,2.66,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 17:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 18:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 19:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 20:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 21:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 22:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-30 23:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 00:00:00,2.49,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 01:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 02:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 03:00:00,2.34,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 04:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 05:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 06:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 07:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 08:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 09:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 10:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 11:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 12:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 13:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 14:00:00,2.66,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 15:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 16:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 17:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 18:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 19:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 20:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 21:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 22:00:00,2.49,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2026-12-31 23:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 00:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 01:00:00,2.34,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 02:00:00,2.32,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 03:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 04:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 05:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 06:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 07:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 08:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 09:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 10:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 11:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 12:00:00,2.66,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 13:00:00,2.68,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 14:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 15:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 16:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 17:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 18:00:00,2.6,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 19:00:00,2.55,79.1,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 20:00:00,2.49,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 21:00:00,2.44,78.8,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 22:00:00,2.39,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-01 23:00:00,2.34,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 00:00:00,2.31,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 01:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 02:00:00,2.3,78.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 03:00:00,2.32,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 04:00:00,2.35,78.6,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 05:00:00,2.4,78.7,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 06:00:00,2.45,78.9,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 07:00:00,2.51,79.0,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 08:00:00,2.56,79.2,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 09:00:00,2.61,79.3,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 10:00:00,2.66,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 11:00:00,2.69,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 12:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 13:00:00,2.7,79.5,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 14:00:00,2.68,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-07,flowers,2027-01-02 15:00:00,2.65,79.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 15:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 16:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 17:00:00,3.14,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 18:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 19:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 20:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 21:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 22:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-18 23:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 00:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 01:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 02:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 03:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 04:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 05:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 06:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 07:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 08:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 09:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 10:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 11:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 12:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 13:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 14:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 15:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 16:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 17:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 18:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 19:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 20:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 21:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 22:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-19 23:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 00:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 01:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 02:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 03:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 04:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 05:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 06:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 07:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 08:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 09:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 10:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 11:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 12:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 13:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 14:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 15:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 16:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 17:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 18:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 19:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 20:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 21:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 22:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-20 23:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 00:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 01:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 02:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 03:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 04:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 05:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 06:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 07:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 08:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 09:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 10:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 11:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 12:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 13:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 14:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 15:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 16:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 17:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 18:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 19:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 20:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 21:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 22:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-21 23:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 00:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 01:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 02:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 03:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 04:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 05:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 06:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 07:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 08:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 09:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 10:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 11:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 12:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 13:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 14:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 15:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 16:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 17:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 18:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 19:00:00,2.93,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 20:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 21:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 22:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-22 23:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 00:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 01:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 02:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 03:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 04:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 05:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 06:00:00,3.07,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 07:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 08:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 09:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 10:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 11:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 12:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 13:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 14:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 15:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 16:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 17:00:00,2.93,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 18:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 19:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 20:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 21:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 22:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-23 23:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 00:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 01:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 02:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 03:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 04:00:00,3.07,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 05:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 06:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 07:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 08:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 09:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 10:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 11:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 12:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 13:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 14:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 15:00:00,2.93,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 16:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 17:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 18:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 19:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 20:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 21:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 22:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-24 23:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 00:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 01:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 02:00:00,3.07,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 03:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 04:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 05:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 06:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 07:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 08:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 09:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 10:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 11:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 12:00:00,3.0,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 13:00:00,2.93,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 14:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 15:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 16:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 17:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 18:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 19:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 20:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 21:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 22:00:00,2.93,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-25 23:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 00:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 01:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 02:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 03:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 04:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 05:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 06:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 07:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 08:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 09:00:00,3.07,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 10:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 11:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 12:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 13:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 14:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 15:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 16:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 17:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 18:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 19:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 20:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 21:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 22:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-26 23:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 00:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 01:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 02:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 03:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 04:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 05:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 06:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 07:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 08:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 09:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 10:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 11:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 12:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 13:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 14:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 15:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 16:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 17:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 18:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 19:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 20:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 21:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 22:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-27 23:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 00:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 01:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 02:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 03:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 04:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 05:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 06:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 07:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 08:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 09:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 10:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 11:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 12:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 13:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 14:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 15:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 16:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 17:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 18:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 19:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 20:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 21:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 22:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-28 23:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 00:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 01:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 02:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 03:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 04:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 05:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 06:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 07:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 08:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 09:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 10:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 11:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 12:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 13:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 14:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 15:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 16:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 17:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 18:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 19:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 20:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 21:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 22:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-29 23:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 00:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 01:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 02:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 03:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 04:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 05:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 06:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 07:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 08:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 09:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 10:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 11:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 12:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 13:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 14:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 15:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 16:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 17:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 18:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 19:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 20:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 21:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 22:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-30 23:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 00:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 01:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 02:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 03:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 04:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 05:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 06:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 07:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 08:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 09:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 10:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 11:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 12:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 13:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 14:00:00,3.19,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 15:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 16:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 17:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 18:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 19:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 20:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 21:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 22:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2026-12-31 23:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 00:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 01:00:00,2.81,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 02:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 03:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 04:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 05:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 06:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 07:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 08:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 09:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 10:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 11:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 12:00:00,3.2,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 13:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 14:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 15:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 16:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 17:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 18:00:00,3.13,86.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 19:00:00,3.06,86.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 20:00:00,2.99,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 21:00:00,2.92,85.6,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 22:00:00,2.86,85.3,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-01 23:00:00,2.8,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 00:00:00,2.77,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 01:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 02:00:00,2.75,84.8,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 03:00:00,2.78,84.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 04:00:00,2.82,85.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 05:00:00,2.87,85.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 06:00:00,2.94,85.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 07:00:00,3.01,86.0,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 08:00:00,3.08,86.4,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 09:00:00,3.14,86.7,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 10:00:00,3.2,86.9,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 11:00:00,3.23,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 12:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 13:00:00,3.25,87.2,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 14:00:00,3.22,87.1,simulated,Upcoming 15-day realistic horizon
+1,CR-10,fishes,2027-01-02 15:00:00,3.18,86.9,simulated,Upcoming 15-day realistic horizon

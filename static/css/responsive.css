@@ -1,0 +1,4 @@
+/* Mobile-first tweaks: tables scroll inside their card, forms stack, touch targets are comfortable */
+.table-responsive{-webkit-overflow-scrolling:touch}
+@media(max-width:575px){.kpi .v{font-size:1.25rem}.card-h{font-size:.9rem}.btn{padding:.45rem .7rem}.chart-box{height:220px}
+.content h1.h4{font-size:1.15rem}.topbar .user-name{display:none}}

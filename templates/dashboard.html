@@ -1,0 +1,37 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Dashboard{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+  <div><h1 class="h4 mb-0">Dashboard</h1><small class="text-muted" id="rangeLabel">Loading…</small></div>
+  <form class="d-flex gap-2" method="get">
+    <select class="form-select form-select-sm" name="days" data-auto>{% for d,l in [(1,'Last 24 h'),(7,'Last 7 days'),(30,'Last 30 days')] %}<option value="{{ d }}" {{ 'selected' if d==days }}>{{ l }}</option>{% endfor %}</select>
+    <select class="form-select form-select-sm" name="source" data-auto>{% for v,l in [('','All data sources'),('manual','Manual only'),('simulated','Simulated only'),('imported','Imported only')] %}<option value="{{ v }}" {{ 'selected' if v==source }}>{{ l }}</option>{% endfor %}</select>
+  </form></div>
+{% if sim %}<div class="simbanner mb-3"><span class="pulse me-1"></span><b>Simulation {{ sim.status }}:</b> {{ sim.name or sim.run_uid }} · {{ sim.scenario }} — readings below from this run are <b>SIMULATED, not real sensor data</b>. <a href="{{ url_for('simulation.simulator') }}">Open controls</a></div>{% endif %}
+{% if not rooms_n %}<div class="card mb-3"><div class="card-b">{{ m.empty('No storage rooms yet. Add a room, or load the demo workspace (simulated data) from Settings.', url_for('core.room_new'), 'Add a room') }}</div></div>{% endif %}
+<div class="row g-3 mb-3">
+{% for ico,val,lab in [('door-closed',rooms_n,'Storage rooms'),('box-seam',items_n,'Batches in storage'),('bell',alerts_open,'Open alerts'),('hourglass-split',expiring|length,'Expiring ≤ 3 days')] %}
+<div class="col-6 col-lg-3"><div class="card"><div class="card-b kpi"><div class="ico"><i class="bi bi-{{ ico }}"></i></div><div><div class="v">{{ val }}</div><div class="l">{{ lab }}</div></div></div></div></div>{% endfor %}</div>
+<div class="row g-3 mb-3">
+ <div class="col-lg-4"><div class="card h-100"><div class="card-h">Food status (latest predictions)</div><div class="card-b"><div class="chart-box sm"><canvas id="statusChart"></canvas></div>
+  <div class="small mt-2 d-flex flex-wrap gap-2">{% for k,v in status.items() if v %}<span>{{ m.status_badge(k) }} {{ v }}</span>{% endfor %}</div>
+  <div class="small text-muted mt-1">Predictions are estimates, not food-safety certifications. Quantities: {% for u,q in qty.items() %}{{ '%.0f'|format(q) }} {{ u }}{{ ', ' if not loop.last }}{% else %}none stored{% endfor %}</div></div></div></div>
+ <div class="col-lg-4"><div class="card h-100"><div class="card-h">Temperature by room</div><div class="card-b"><div class="chart-box"><canvas id="tempChart"></canvas></div></div></div></div>
+ <div class="col-lg-4"><div class="card h-100"><div class="card-h">Humidity by room</div><div class="card-b"><div class="chart-box"><canvas id="humChart"></canvas></div></div></div></div>
+</div>
+<div class="card mb-3"><div class="card-h">Room overview <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('monitoring.monitoring_page') }}">Monitoring health</a></div>
+<div class="card-b"><div class="row g-3">
+{% for c in room_cards %}<div class="col-md-6 col-xl-4"><div class="card room-card {{ c.health.state }}"><div class="card-b">
+ <div class="d-flex justify-content-between"><a class="fw-semibold" href="{{ url_for('core.room_detail', room_id=c.room.id) }}">{{ c.room.name }}</a>{{ m.health_badge(c.health.state, c.health.label) }}</div>
+ <div class="small text-muted">{{ c.room.code }}</div>
+ {% if c.last %}<div class="my-2"><span class="fs-5 fw-bold">{{ c.last.temperature_c }} °C</span> · <span class="fs-5 fw-bold">{{ c.last.humidity_pct }} %</span> {{ m.src_badge(c.last.source_type) }}<div class="small text-muted">{{ c.last.recorded_at|dt }}</div></div>{% else %}<div class="my-2 text-muted">No readings yet</div>{% endif %}
+ <div class="small d-flex gap-2 flex-wrap">{% if c.active_breaches %}<span class="badge-s b-spoiled">{{ c.active_breaches }} active breach(es)</span>{% endif %}
+ {% for k,v in c.classes.items() if v %}<span>{{ m.status_badge(k if k!='Unknown' else None) }} {{ v }}</span>{% endfor %}</div></div></div></div>
+{% else %}<div class="col-12">{{ m.empty('No rooms to show.') }}</div>{% endfor %}</div></div></div>
+<div class="row g-3">
+ <div class="col-lg-4"><div class="card h-100"><div class="card-h">Open alerts by severity</div><div class="card-b"><div class="chart-box sm"><canvas id="alertChart"></canvas></div></div></div></div>
+ <div class="col-lg-6"><div class="card h-100"><div class="card-h">Expiring soon (known expiry dates)</div><div class="table-responsive"><table class="table table-compact mb-0"><tbody>
+ {% for b in expiring %}<tr><td><a href="{{ url_for('core.batch_detail', batch_id=b.id) }}">{{ b.batch_code }}</a> {{ b.item.name }}</td><td>{{ b.room.name }}</td><td class="text-end">{% set d=(b.expiry_date-today).days %}<span class="badge-s {{ 'b-spoiled' if d<0 else 'b-risk' }}">{{ 'expired' if d<0 else d ~ ' d' }}</span></td></tr>{% else %}<tr><td>{{ m.empty('No batches expiring within 3 days.') }}</td></tr>{% endfor %}</tbody></table></div></div></div>
+ <div class="col-lg-6"><div class="card h-100"><div class="card-h">Recent predictions <a href="{{ url_for('ml.predictions') }}" class="small">Open</a></div><div class="table-responsive"><table class="table table-compact mb-0"><tbody>
+ {% for p in predictions %}<tr><td>{{ p.batch.batch_code if p.batch else '—' }}</td><td>{% if p.batch and p.batch.is_expired %}{{ m.status_badge('Spoiled') }}{% elif p.status=='ok' %}{{ m.status_badge(p.predicted_class) }}{% else %}<span class="text-muted small">insufficient data</span>{% endif %}</td><td class="small">{% if p.status=='ok' %}risk {{ p.risk_score }} · conf. {{ p.confidence }}{% if p.predicted_class=='Spoiled' and p.batch and p.batch.expiry_date and p.batch.expiry_date > today %}<div class="text-warning">Model estimate; labelled expiry is {{ (p.batch.expiry_date-today).days }} days away.</div>{% endif %}{% else %}{{ p.insufficient_reason }}{% endif %}</td></tr>{% else %}<tr><td>{{ m.empty('No predictions yet.', url_for('ml.predictions'), 'Go to predictions') }}</td></tr>{% endfor %}</tbody></table></div></div></div>
+</div>{% endblock %}
+{% block scripts %}<script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>{% endblock %}

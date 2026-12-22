@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Sign in{% endblock %}
+{% block public %}<div class="auth-wrap"><div class="card auth-card"><div class="card-b p-4">
+<div class="text-center mb-3"><i class="bi bi-snow2 fs-1" style="color:var(--brand)"></i><h1 class="h4 mb-0">Smart Cold Storage</h1><small class="text-muted">Monitoring & food spoilage prediction</small></div>
+{% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, msg in msgs %}<div class="alert alert-{{ cat if cat in ['success','danger','warning','info'] else 'info' }} py-2">{{ msg }}</div>{% endfor %}{% endwith %}
+<form method="post" novalidate>{{ m.csrf() }}
+<div class="mb-3"><label class="form-label">Username or email</label><input name="identifier" class="form-control" required autofocus autocomplete="username"></div>
+<div class="mb-3"><label class="form-label">Password</label><input type="password" name="password" class="form-control" required autocomplete="current-password"></div>
+<button class="btn btn-brand w-100">Sign in</button></form>
+<p class="text-center small mt-3 mb-0">New here? <a href="{{ url_for('auth.register') }}">Create an account</a></p>
+</div></div></div>{% endblock %}

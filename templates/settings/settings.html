@@ -1,0 +1,20 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Settings{% endblock %}
+{% block content %}<h1 class="h4 mb-3">Settings</h1><div class="row g-3">
+<div class="col-lg-6"><div class="card"><div class="card-h">Notifications & display</div><div class="card-b"><form method="post" class="row g-2">{{ m.csrf() }}<input type="hidden" name="section" value="prefs">{% set p = current_user.prefs %}
+<div class="col-12 form-check ms-2"><input class="form-check-input" type="checkbox" name="notify_in_app" id="n1" {{ 'checked' if p.notify_in_app }}><label class="form-check-label" for="n1">In-app notifications for new alerts</label></div>
+<div class="col-12 form-check ms-2"><input class="form-check-input" type="checkbox" name="notify_email" id="n2" {{ 'checked' if p.notify_email }}><label class="form-check-label" for="n2">Email notifications (preference stored; no mail server is configured by default)</label></div>
+<div class="col-6"><label class="form-label">Minimum severity to notify</label><select class="form-select form-select-sm" name="min_severity">{% for s in severities %}<option {{ 'selected' if p.min_severity==s }}>{{ s }}</option>{% endfor %}</select></div>
+<div class="col-3"><label class="form-label">Rows per page</label><select class="form-select form-select-sm" name="page_size">{% for n in [10,15,25,50] %}<option {{ 'selected' if p.page_size==n }}>{{ n }}</option>{% endfor %}</select></div>
+<div class="col-3"><label class="form-label">Theme</label><select class="form-select form-select-sm" name="theme"><option {{ 'selected' if p.theme=='light' }}>light</option><option {{ 'selected' if p.theme=='dark' }}>dark</option></select></div>
+<div class="col-12"><button class="btn btn-brand">Save preferences</button></div></form></div></div></div>
+<div class="col-lg-6"><div class="card mb-3"><div class="card-h">Change password</div><div class="card-b"><form method="post" class="row g-2">{{ m.csrf() }}<input type="hidden" name="section" value="password">
+<div class="col-12"><input class="form-control form-control-sm" type="password" name="current" placeholder="Current password" required autocomplete="current-password"></div><div class="col-6"><input class="form-control form-control-sm" type="password" name="new" placeholder="New password" required autocomplete="new-password"></div><div class="col-6"><input class="form-control form-control-sm" type="password" name="confirm" placeholder="Confirm" required autocomplete="new-password"></div>
+<div class="col-12"><button class="btn btn-brand">Change password</button></div></form></div></div>
+{% if current_user.is_admin %}<div class="card mb-3"><div class="card-h">Add workspace user</div><div class="card-b"><form method="post" action="{{ url_for('settings.add_workspace_user') }}" class="row g-2">{{ m.csrf() }}
+<div class="col-md-4"><input class="form-control form-control-sm" name="username" placeholder="Username" required></div>
+<div class="col-md-4"><input class="form-control form-control-sm" name="email" type="email" placeholder="Email" required></div>
+<div class="col-md-4"><select class="form-select form-select-sm" name="role"><option value="operator">Operator</option><option value="viewer">Viewer</option></select></div>
+<div class="col-12"><input class="form-control form-control-sm" type="password" name="password" placeholder="Temporary password" required></div>
+<div class="col-12"><button class="btn btn-brand">Add user</button></div></form></div></div>{% endif %}
+{% if current_user.can_write %}<div class="card"><div class="card-h">Demo workspace</div><div class="card-b small">Creates 3 rooms, 7 batches, <b>SIMULATED</b> history and a model trained on the <b>SYNTHETIC</b> sample dataset, so every page has content. Everything is labelled as such.
+<form method="post" action="{{ url_for('settings.load_demo') }}" class="mt-2">{{ m.csrf() }}<button class="btn btn-sm btn-outline-secondary js-busy">Load demo workspace</button></form></div></div>{% endif %}</div></div>{% endblock %}

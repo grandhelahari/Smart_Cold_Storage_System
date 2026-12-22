@@ -1,0 +1,10 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Rooms{% endblock %}
+{% block content %}<div class="d-flex justify-content-between flex-wrap gap-2 mb-3"><h1 class="h4 mb-0">Storage rooms</h1>
+<div class="d-flex gap-2"><form class="d-flex" method="get"><input class="form-control form-control-sm" name="q" value="{{ q }}" placeholder="Search rooms"></form>
+{% if current_user.can_write %}<a class="btn btn-sm btn-brand" href="{{ url_for('core.room_new') }}"><i class="bi bi-plus-lg"></i> Add room</a>{% endif %}</div></div>
+<div class="row g-3">{% for r in rooms %}{% set h = health[r.id] %}<div class="col-md-6 col-xl-4"><div class="card room-card {{ h.health.state }}"><div class="card-b">
+<div class="d-flex justify-content-between"><a class="fw-semibold" href="{{ url_for('core.room_detail', room_id=r.id) }}">{{ r.name }}</a>{{ m.health_badge(h.health.state, h.health.label) }}</div>
+<div class="small text-muted">{{ r.code }}{% if not r.is_active %} · inactive{% endif %}</div>
+<div class="small mt-2">{% if r.temp_min is not none %}Safe range: {{ r.temp_min }}–{{ r.temp_max }} °C, {{ r.hum_min }}–{{ r.hum_max }} %{% else %}No room-level range (food-wise thresholds apply){% endif %}</div>
+<div class="small text-muted">Last reading: {{ h.last_reading_at|dt }} {{ m.src_badge(h.last_source) }}</div></div></div></div>
+{% else %}<div class="col-12"><div class="card">{{ m.empty('No rooms found.', url_for('core.room_new'), 'Add your first room') }}</div></div>{% endfor %}</div>{% endblock %}

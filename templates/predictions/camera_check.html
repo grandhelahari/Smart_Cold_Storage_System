@@ -1,0 +1,145 @@
+{% extends 'base.html' %}
+{% block title %}Camera food check{% endblock %}
+{% block content %}
+<div class="d-flex justify-content-between flex-wrap gap-2 mb-3">
+  <div><h1 class="h4 mb-1">Camera food check</h1><p class="text-muted small mb-0">Use a live webcam or upload an image for a CPU-only visual spoilage check.</p></div>
+  <a class="btn btn-sm btn-outline-secondary" href="{{ url_for('ml.predictions') }}">Prediction history</a>
+</div>
+<div class="alert alert-warning small">This check uses a CPU vision model with visual fallback analysis. It is a screening aid, not a food-safety certification.</div>
+<div class="row g-3">
+  <div class="col-lg-6">
+    <div class="card h-100"><div class="card-b">
+      <h2 class="h6"><i class="bi bi-camera-video"></i> Live webcam</h2>
+      <video id="cameraVideo" class="w-100 rounded border bg-dark" autoplay muted playsinline style="max-height:360px"></video>
+      <canvas id="cameraCanvas" width="640" height="480" class="w-100 rounded border mt-2" style="max-height:360px"></canvas>
+      <div class="d-flex gap-2 mt-2">
+        <button type="button" id="startCamera" class="btn btn-sm btn-brand"><i class="bi bi-camera-video"></i> Start camera</button>
+        <button type="button" id="captureCamera" class="btn btn-sm btn-outline-secondary" disabled><i class="bi bi-camera"></i> Capture & check</button>
+      </div>
+      <div id="cameraMessage" class="small text-muted mt-2"></div>
+    </div></div>
+  </div>
+  <div class="col-lg-6">
+    <div class="card h-100"><div class="card-b">
+      <h2 class="h6"><i class="bi bi-upload"></i> Saved image</h2>
+      <label class="form-label" for="imageFile">Choose an image</label>
+      <input id="imageFile" class="form-control" type="file" accept="image/*">
+      <button type="button" id="checkFile" class="btn btn-sm btn-brand mt-2" disabled><i class="bi bi-search"></i> Check image</button>
+      <div id="filePreview" class="mt-3"></div>
+    </div></div>
+  </div>
+</div>
+<div id="resultPanel" class="card mt-3" hidden>
+  <div class="card-b">
+    <div class="d-flex align-items-center gap-2"><span class="text-muted">Status</span><strong id="resultStatus" class="fs-5"></strong></div>
+    <div id="resultSummary" class="small text-muted mt-1"></div>
+    <ul id="resultDetails" class="small mb-0 mt-2"></ul>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+(function () {
+  const endpoint = {{ url_for('ml.camera_check_analyze')|tojson }};
+  const csrfToken = document.querySelector('meta[name="csrf-token"]').content;
+  const video = document.getElementById('cameraVideo');
+  const canvas = document.getElementById('cameraCanvas');
+  const startButton = document.getElementById('startCamera');
+  const captureButton = document.getElementById('captureCamera');
+  const cameraMessage = document.getElementById('cameraMessage');
+  const fileInput = document.getElementById('imageFile');
+  const fileButton = document.getElementById('checkFile');
+  const resultPanel = document.getElementById('resultPanel');
+  const resultStatus = document.getElementById('resultStatus');
+  const resultSummary = document.getElementById('resultSummary');
+  const resultDetails = document.getElementById('resultDetails');
+  let stream = null;
+
+  function showResult(result) {
+    resultPanel.hidden = false;
+    resultStatus.textContent = result.status;
+    resultStatus.className = result.status === 'Spoiled' ? 'fs-5 text-danger' : 'fs-5 text-success';
+    resultSummary.textContent = result.status === 'Spoiled'
+      ? 'A visual spoilage indicator was detected. Review the details below.'
+      : 'No configured visual spoilage indicator was detected.';
+    resultDetails.innerHTML = '';
+    result.detections.forEach(function (item) {
+      const li = document.createElement('li');
+      li.textContent = item.detail;
+      resultDetails.appendChild(li);
+    });
+  }
+
+  async function sendImage(blob, inputMethod) {
+    const form = new FormData();
+    form.append('image', blob, inputMethod === 'camera' ? 'camera.jpg' : fileInput.files[0].name);
+    form.append('input_method', inputMethod);
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: {'X-CSRFToken': csrfToken},
+        body: form
+      });
+      const payload = await response.json();
+      if (!response.ok) throw new Error(payload.error || 'The image could not be checked.');
+      showResult(payload);
+    } catch (error) {
+      resultPanel.hidden = false;
+      resultStatus.textContent = 'Check failed';
+      resultStatus.className = 'fs-5 text-danger';
+      resultSummary.textContent = error.message;
+      resultDetails.innerHTML = '';
+    }
+  }
+
+  startButton.addEventListener('click', async function () {
+    if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+      cameraMessage.textContent = 'Camera access is not supported by this browser.';
+      return;
+    }
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({video: {facingMode: 'environment'}, audio: false});
+      video.srcObject = stream;
+      captureButton.disabled = false;
+      cameraMessage.textContent = 'Camera ready. Position the food in the frame and capture.';
+    } catch (error) {
+      cameraMessage.textContent = 'Camera could not be started: ' + error.message;
+    }
+  });
+
+  captureButton.addEventListener('click', function () {
+    if (!stream || video.readyState < 2) {
+      cameraMessage.textContent = 'Camera is not ready yet.';
+      return;
+    }
+    const context = canvas.getContext('2d');
+    context.drawImage(video, 0, 0, canvas.width, canvas.height);
+    canvas.toBlob(function (blob) {
+      if (blob) sendImage(blob, 'camera');
+    }, 'image/jpeg', 0.9);
+  });
+
+  fileInput.addEventListener('change', function () {
+    fileButton.disabled = !fileInput.files.length;
+    const preview = document.getElementById('filePreview');
+    preview.innerHTML = '';
+    if (fileInput.files.length) {
+      const image = document.createElement('img');
+      image.src = URL.createObjectURL(fileInput.files[0]);
+      image.className = 'img-fluid rounded border';
+      image.style.maxHeight = '260px';
+      image.onload = function () { URL.revokeObjectURL(image.src); };
+      preview.appendChild(image);
+    }
+  });
+
+  fileButton.addEventListener('click', function () {
+    if (fileInput.files.length) sendImage(fileInput.files[0], 'upload');
+  });
+
+  window.addEventListener('beforeunload', function () {
+    if (stream) stream.getTracks().forEach(function (track) { track.stop(); });
+  });
+})();
+</script>
+{% endblock %}

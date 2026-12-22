@@ -1,0 +1,2 @@
+.room-card{border-left:4px solid var(--unknown)}.room-card.fresh{border-left-color:var(--fresh)}.room-card.stale,.room-card.no_data{border-left-color:var(--risk)}
+.room-card.inactive{opacity:.7}.legend-dot{display:inline-block;width:.65rem;height:.65rem;border-radius:50%;margin-right:.3rem}

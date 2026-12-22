@@ -1,0 +1,9 @@
+{% import 'macros.html' as m %}<form method="post" class="row g-3">{{ m.csrf() }}
+{{ m.field('food_name','Food item',form,required=True) }}
+<div class="col-md-6"><label class="form-label">Category *</label><select class="form-select form-select-sm" name="category_id" required>{% for c in cats %}<option value="{{ c.id }}" {{ 'selected' if form.get('category_id')|string==c.id|string }}>{{ c.name }}</option>{% endfor %}</select></div>
+<div class="col-md-6"><label class="form-label">Storage room *</label><select class="form-select form-select-sm" name="room_id" required>{% for r in rooms %}<option value="{{ r.id }}" {{ 'selected' if form.get('room_id')|string==r.id|string }}>{{ r.code }} · {{ r.name }}</option>{% endfor %}</select></div>
+{{ m.field('batch_code','Batch ID',form,help='Leave empty to generate a unique ID automatically',cols='col-md-6') }}
+{{ m.field('quantity','Quantity',form,'number',True,'any',0,cols='col-6 col-md-3') }}
+<div class="col-6 col-md-3"><label class="form-label">Unit *</label><select class="form-select form-select-sm" name="unit">{% for u in units %}<option {{ 'selected' if form.get('unit')==u }}>{{ u }}</option>{% endfor %}</select></div>
+{{ m.field('storage_date','Storage date',form,'date',True,cols='col-md-6') }}{{ m.field('expiry_date','Known expiry date (optional)',form,'date',help='From the label/supplier - not a model estimate',cols='col-md-6') }}
+<div class="col-12 d-flex gap-2"><button class="btn btn-brand">Save batch</button><a class="btn btn-outline-secondary" href="{{ url_for('core.inventory') }}">Cancel</a></div></form>

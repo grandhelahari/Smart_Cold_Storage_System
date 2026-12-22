@@ -1,0 +1,12 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Alerts{% endblock %}
+{% block content %}<h1 class="h4 mb-3">Alerts</h1>
+<form class="card mb-3" method="get"><div class="card-b row g-2">
+<div class="col-md-4"><input class="form-control form-control-sm" name="q" value="{{ args.get('q','') }}" placeholder="Search alerts"></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="severity"><option value="">Any severity</option>{% for s in ['Critical','High','Medium','Low'] %}<option {{ 'selected' if args.get('severity')==s }}>{{ s }}</option>{% endfor %}</select></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="type"><option value="">Any type</option>{% for s in ['temperature','humidity','prediction','expiry','prolonged','stale_data'] %}<option {{ 'selected' if args.get('type')==s }}>{{ s }}</option>{% endfor %}</select></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="room_id"><option value="">All rooms</option>{% for r in rooms %}<option value="{{ r.id }}" {{ 'selected' if args.get('room_id')==r.id|string }}>{{ r.code }}</option>{% endfor %}</select></div>
+<div class="col-12 col-md-2"><button class="btn btn-sm btn-brand w-100">Filter</button></div></div></form>
+<div class="card"><div class="table-responsive"><table class="table table-compact table-hover mb-0"><thead><tr><th>Severity</th><th>Alert</th><th>Type</th><th>State</th><th>Room / batch</th><th>×</th><th>Last seen</th><th>Source</th></tr></thead><tbody>
+{% for a in page.items %}<tr class="{{ '' if a.is_read else 'fw-semibold' }}"><td>{{ m.sev_badge(a.severity) }}{% if a.escalation_level %} <span class="badge text-bg-dark">L{{ a.escalation_level }}</span>{% endif %}</td>
+<td><a href="{{ url_for('monitoring.alert_detail', alert_id=a.id) }}">{{ a.title }}</a></td><td>{{ a.alert_type.replace('_',' ') }}</td><td>{{ a.state }}</td><td>{{ a.room.code if a.room }} {{ ('· ' ~ a.batch.batch_code) if a.batch }}</td><td>{{ a.occurrence_count }}</td><td>{{ a.last_seen|dt }}</td><td>{{ m.src_badge(a.source_type.split(',')[0] if a.source_type) }}</td></tr>
+{% else %}<tr><td colspan="8">{{ m.empty('No alerts match these filters.') }}</td></tr>{% endfor %}</tbody></table></div></div>{{ m.pager(page, 'monitoring.alerts', args) }}{% endblock %}

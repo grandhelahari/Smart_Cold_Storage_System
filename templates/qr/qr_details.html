@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Batch {{ batch.batch_code }}{% endblock %}
+{% block content %}<div class="card mx-auto" style="max-width:520px"><div class="card-b"><h1 class="h5">{{ batch.item.name }}</h1><div class="text-muted small mb-2">Batch {{ batch.batch_code }}</div>{{ m.status_badge(batch.effective_class) }}
+<dl class="row mt-3 small mb-0"><dt class="col-5">Category</dt><dd class="col-7">{{ batch.item.category.name }}</dd><dt class="col-5">Room</dt><dd class="col-7">{{ batch.room.name }}</dd><dt class="col-5">Quantity</dt><dd class="col-7">{{ batch.quantity|num(2) }} {{ batch.unit }}</dd>
+<dt class="col-5">Stored</dt><dd class="col-7">{{ batch.storage_date|dt }}</dd><dt class="col-5">Known expiry</dt><dd class="col-7">{{ batch.expiry_date|dt }}{% if days_left is not none %} ({{ days_left }} d){% endif %}</dd><dt class="col-5">Status</dt><dd class="col-7">{{ batch.lifecycle.replace('_',' ') }}</dd></dl>
+<a class="btn btn-brand w-100 mt-3" href="{{ url_for('core.batch_detail', batch_id=batch.id) }}">Full history & predictions</a></div></div>{% endblock %}

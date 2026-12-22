@@ -1,0 +1,5 @@
+.form-control,.form-select{border-color:var(--line);background-color:var(--card);color:var(--ink)}
+.form-control:focus,.form-select:focus{border-color:var(--brand-2);box-shadow:0 0 0 .2rem rgba(15,163,177,.18)}
+.auth-wrap{min-height:100vh;display:grid;place-items:center;background:linear-gradient(135deg,#0a2f3a,#0b6f7c 60%,#0fa3b1);padding:1rem}
+.auth-card{width:100%;max-width:430px}
+.btn-brand{background:var(--brand);border-color:var(--brand);color:#fff}.btn-brand:hover{background:#09606b;color:#fff}

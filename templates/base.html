@@ -1,0 +1,54 @@
+{% import 'macros.html' as m %}<!doctype html>
+<html lang="en" data-theme="{{ current_user.prefs.theme if current_user else 'light' }}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<title>{% block title %}{% endblock %} · Smart Cold Storage</title>
+<link rel="icon" href="{{ url_for('static', filename='images/logo.png') }}">
+<link href="{{ url_for('static', filename='vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet">
+<link href="{{ url_for('static', filename='vendor/bootstrap-icons/css/bootstrap-icons.min.css') }}" rel="stylesheet">
+{% for css in ['style','responsive','forms','dashboard'] %}<link rel="stylesheet" href="{{ url_for('static', filename='css/' ~ css ~ '.css') }}">{% endfor %}
+</head><body>
+{% if current_user %}
+{% macro nav(endpoint, icon, text, match=None) %}<a class="nav-i {{ 'active' if (request.endpoint or '').startswith(match or endpoint) }}" href="{{ url_for(endpoint) }}"><i class="bi bi-{{ icon }}"></i>{{ text }}</a>{% endmacro %}
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="{{ url_for('core.dashboard') }}"><i class="bi bi-snow2"></i><span>Smart Cold<br>Storage</span></a>
+  <div class="grp">Overview</div>{{ nav('core.dashboard','speedometer2','Dashboard') }}
+  <div class="grp">Storage</div>
+  {{ nav('core.rooms','door-closed','Rooms','core.room') }}{{ nav('core.categories','tags','Food categories','core.categor') }}
+  {{ nav('core.inventory','box-seam','Inventory & batches','core.inventory') }}
+  <div class="grp">Monitoring</div>
+  {{ nav('monitoring.monitoring_page','activity','Monitoring & readings','monitoring.monitoring_page') }}{{ nav('monitoring.thresholds','sliders','Thresholds','monitoring.threshold') }}
+  {{ nav('monitoring.alerts','bell','Alerts','monitoring.alert') }}{# {{ nav('monitoring.timeline','clock-history','Event timeline','monitoring.timeline') }} #}
+  <div class="grp">Simulation</div>
+  {{ nav('simulation.simulator','play-circle','Multi-room simulator','simulation.simulator') }}<!--{{ nav('simulation.what_if','question-diamond','What-If simulator','simulation.what_if') }}-->
+  <div class="grp">AI & data</div>
+  {{ nav('ml.preprocessing','funnel','Data preprocessing','ml.preprocessing') }}{{ nav('ml.models','diagram-3','Model management','ml.model') }}
+  {{ nav('ml.camera_check','camera-video','Camera food check','ml.camera_check') }}
+  <div class="grp">Insights</div>
+  {{ nav('insights.analytics_page','graph-up','Analytics','insights.analytics') }}{{ nav('insights.waste','recycle','Food waste','insights.waste') }}{{ nav('insights.reports','file-earmark-arrow-down','Reports','insights.report') }}
+  <div class="grp">Account</div>{{ nav('settings.profile','person-circle','Profile') }}{{ nav('settings.settings','gear','Settings') }}
+</aside>
+<div class="main">
+  <div class="topbar no-print">
+    <button class="btn btn-sm btn-outline-secondary" id="menuBtn" aria-label="Menu"><i class="bi bi-list"></i></button>
+    <div class="fw-semibold d-none d-md-block">{{ project_name }}</div><div class="ms-auto d-flex align-items-center gap-2">
+      <a class="btn btn-sm btn-outline-secondary position-relative" href="{{ url_for('monitoring.notifications') }}" title="Notifications"><i class="bi bi-bell"></i>
+        {% if unread_notifications %}<span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">{{ unread_notifications if unread_notifications < 100 else '99+' }}</span>{% endif %}</a>
+      <span class="user-name small text-muted">{{ current_user.full_name or current_user.username }} <span class="badge text-bg-light">{{ current_user.role }}</span></span>
+      <form method="post" action="{{ url_for('auth.logout') }}">{{ m.csrf() }}<button class="btn btn-sm btn-outline-secondary" title="Sign out"><i class="bi bi-box-arrow-right"></i></button></form>
+    </div></div>
+  <main class="content">
+    {% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, msg in msgs %}
+    <div class="alert alert-{{ cat if cat in ['success','danger','warning','info'] else 'info' }} alert-dismissible py-2" role="alert">{{ msg }}<button type="button" class="btn-close" data-bs-dismiss="alert"></button></div>{% endfor %}{% endwith %}
+    {% block content %}{% endblock %}
+  </main></div></div>
+{% else %}{% block public %}{% endblock %}{% endif %}
+<script src="{{ url_for('static', filename='vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
+<script src="{{ url_for('static', filename='vendor/chartjs/chart.umd.min.js') }}"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+<script src="{{ url_for('static', filename='js/charts.js') }}"></script>
+<script src="{{ url_for('static', filename='js/filters.js') }}"></script>
+<script src="{{ url_for('static', filename='js/predictions.js') }}"></script>
+{% block scripts %}{% endblock %}
+</body></html>

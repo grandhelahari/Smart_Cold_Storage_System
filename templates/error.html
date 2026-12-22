@@ -1,0 +1,3 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Error {{ code }}{% endblock %}
+{% block content %}{{ self.body() }}{% endblock %}{% block public %}{{ self.body() }}{% endblock %}
+{% block body %}<div class="container py-5 text-center"><h1 class="display-4">{{ code }}</h1><p class="lead">{{ message }}</p><a class="btn btn-brand" href="/">Back to the dashboard</a></div>{% endblock %}

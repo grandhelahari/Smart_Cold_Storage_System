@@ -1,0 +1,17 @@
+{% macro csrf() %}<input type="hidden" name="csrf_token" value="{{ csrf_token() }}">{% endmacro %}
+{% macro status_badge(c) %}{% set k = {'Fresh':'b-fresh','At Risk':'b-risk','Spoiled':'b-spoiled'}.get(c,'b-unknown') %}<span class="badge-s {{ k }}">{{ c or 'No prediction' }}</span>{% endmacro %}
+{% macro src_badge(s) %}{% if s %}<span class="badge-s b-src src-{{ s }}" title="Where this data came from">{{ {'manual':'MANUAL','simulated':'SIMULATED','imported':'IMPORTED','what_if':'WHAT-IF'}.get(s, s|upper) }}</span>{% endif %}{% endmacro %}
+{% macro sev_badge(s) %}<span class="badge-s sev-{{ s }}">{{ s }}</span>{% endmacro %}
+{% macro health_badge(state, label) %}{% set k = {'fresh':'b-fresh','stale':'b-risk','no_data':'b-risk','paused':'b-unknown','inactive':'b-unknown'}.get(state,'b-unknown') %}<span class="badge-s {{ k }}">{{ label }}</span>{% endmacro %}
+{% macro empty(msg, link=None, link_text=None) %}<div class="empty"><i class="bi bi-inbox fs-3 d-block mb-1"></i>{{ msg }}{% if link %}<div class="mt-2"><a class="btn btn-sm btn-brand" href="{{ link }}">{{ link_text }}</a></div>{% endif %}</div>{% endmacro %}
+{% macro pager(page, endpoint, args) %}{% if page.pages and page.pages > 1 %}
+<nav class="d-flex justify-content-between align-items-center mt-2 flex-wrap gap-2"><small class="text-muted">{{ page.total }} record(s) · page {{ page.page }} of {{ page.pages }}</small>
+<ul class="pagination pagination-sm mb-0">
+{% if page.has_prev %}<li class="page-item"><a class="page-link" href="{{ url_for(endpoint, **dict(args.to_dict(), page=page.prev_num)) }}">‹</a></li>{% endif %}
+{% for n in page.iter_pages(left_edge=1, right_edge=1, left_current=1, right_current=2) %}{% if n %}<li class="page-item {{ 'active' if n == page.page }}"><a class="page-link" href="{{ url_for(endpoint, **dict(args.to_dict(), page=n)) }}">{{ n }}</a></li>{% else %}<li class="page-item disabled"><span class="page-link">…</span></li>{% endif %}{% endfor %}
+{% if page.has_next %}<li class="page-item"><a class="page-link" href="{{ url_for(endpoint, **dict(args.to_dict(), page=page.next_num)) }}">›</a></li>{% endif %}
+</ul></nav>{% elif page.total is defined %}<small class="text-muted d-block mt-2">{{ page.total }} record(s)</small>{% endif %}{% endmacro %}
+{% macro field(name, label, form, type='text', required=False, step=None, min=None, max=None, help=None, cols='col-md-6') %}
+<div class="{{ cols }}"><label class="form-label" for="f_{{ name }}">{{ label }}{% if required %} *{% endif %}</label>
+<input class="form-control form-control-sm" id="f_{{ name }}" name="{{ name }}" type="{{ type }}" value="{{ form.get(name, '') if form.get(name, '') is not none else '' }}" {{ 'required' if required }} {% if step %}step="{{ step }}"{% endif %} {% if min is not none %}min="{{ min }}"{% endif %} {% if max is not none %}max="{{ max }}"{% endif %}>
+{% if help %}<div class="form-text">{{ help }}</div>{% endif %}</div>{% endmacro %}

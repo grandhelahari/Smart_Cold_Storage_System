@@ -1,0 +1,37 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Food categories{% endblock %}
+{% block content %}<h1 class="h4 mb-3">Food categories</h1>
+<div class="row g-3"><div class="col-lg-8"><div class="card"><div class="card-h">Categories & default safe ranges</div>
+<div class="table-responsive"><table class="table table-compact mb-0"><thead><tr><th>Category</th><th>Temp °C</th><th>Humidity %</th><th>Ref. shelf life</th><th>Foods</th><th></th></tr></thead><tbody>
+{% for c in cats %}<tr><td class="fw-semibold">{{ c.name }}</td><td>{{ c.temp_min }} – {{ c.temp_max }}</td><td>{{ c.hum_min }} – {{ c.hum_max }}</td><td>{{ (c.reference_shelf_life_days ~ ' d') if c.reference_shelf_life_days else '—' }}</td><td>{{ counts[c.id] }}</td>
+<td class="text-end text-nowrap">{% if current_user.can_write %}<button class="btn btn-sm btn-outline-secondary" data-bs-toggle="collapse" data-bs-target="#e{{ c.id }}">Edit</button>
+<form class="d-inline" method="post" action="{{ url_for('core.category_delete', cat_id=c.id) }}" data-confirm="Delete category {{ c.name }}?">{{ m.csrf() }}<button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button></form>{% endif %}</td></tr>
+<tr class="collapse" id="e{{ c.id }}"><td colspan="6"><form method="post" action="{{ url_for('core.category_edit', cat_id=c.id) }}" class="row g-2">{{ m.csrf() }}
+<div class="col-md-3"><input class="form-control form-control-sm" name="name" value="{{ c.name }}" required></div>
+{% for k in ['temp_min','temp_max','hum_min','hum_max'] %}<div class="col-6 col-md-1"><input class="form-control form-control-sm" name="{{ k }}" value="{{ c[k] }}" type="number" step="0.1" title="{{ k }}" required></div>{% endfor %}
+<div class="col-md-2"><input class="form-control form-control-sm" name="reference_shelf_life_days" value="{{ c.reference_shelf_life_days or '' }}" type="number" placeholder="shelf days"></div>
+<div class="col-md-2"><input class="form-control form-control-sm" name="notes" value="{{ c.notes }}" placeholder="notes"></div><div class="col-auto"><button class="btn btn-sm btn-brand">Save</button></div></form></td></tr>
+{% else %}<tr><td colspan="6">{{ m.empty('No categories yet.') }}</td></tr>{% endfor %}</tbody></table></div>
+<div class="card-b small text-muted">Starting values are editable <b>reference defaults</b>, not regulatory food-safety standards. Reference shelf life is data you maintain, not a model estimate.</div></div></div>
+{% if current_user.can_write %}<div class="col-lg-4"><div class="card"><div class="card-h">Add category</div><div class="card-b"><form method="post" class="row g-2">{{ m.csrf() }}
+{{ m.field('name','Name',form,required=True,cols='col-12') }}{{ m.field('temp_min','Min °C',form,'number',True,'0.1',-40,60,cols='col-6') }}{{ m.field('temp_max','Max °C',form,'number',True,'0.1',-40,60,cols='col-6') }}
+{{ m.field('hum_min','Min %RH',form,'number',True,'0.1',0,100,cols='col-6') }}{{ m.field('hum_max','Max %RH',form,'number',True,'0.1',0,100,cols='col-6') }}
+{{ m.field('reference_shelf_life_days','Reference shelf life (days, optional)',form,'number',False,'1',0,3650,cols='col-12') }}{{ m.field('notes','Notes',form,cols='col-12') }}
+<div class="col-12 form-check ms-1"><input class="form-check-input" type="checkbox" id="create_initial_batch" name="create_initial_batch" {{ 'checked' if form.get('create_initial_batch') == 'on' }}>
+<label class="form-check-label" for="create_initial_batch">Also create initial inventory batch</label></div>
+<div class="col-12" id="initial-batch-fields" {{ 'hidden' if form.get('create_initial_batch') != 'on' }}>
+<div class="row g-2 border rounded p-2 mx-0">
+<div class="col-12"><label class="form-label" for="initial_room_id">Storage room</label><select class="form-select form-select-sm" id="initial_room_id" name="initial_room_id">
+<option value="">Auto-select first active room</option>{% for r in rooms %}<option value="{{ r.id }}" {{ 'selected' if form.get('initial_room_id')|string == r.id|string }}>{{ r.code }} · {{ r.name }}</option>{% endfor %}
+</select><div class="form-text">The first active room is used if left blank.</div></div>
+<div class="col-6"><label class="form-label" for="initial_quantity">Initial quantity</label><input class="form-control form-control-sm" id="initial_quantity" name="initial_quantity" type="number" min="0.0001" max="1000000" step="any" value="{{ form.get('initial_quantity', '1') }}"><div class="form-text">Defaults to 1.</div></div>
+<div class="col-6"><label class="form-label" for="initial_unit">Unit</label><select class="form-select form-select-sm" id="initial_unit" name="initial_unit">{% for u in units %}<option value="{{ u }}" {{ 'selected' if (form.get('initial_unit') or 'kg') == u }}>{{ u }}</option>{% endfor %}</select><div class="form-text">Defaults to kg.</div></div>
+<div class="col-12 form-text">The category name is used as the food item name. Storage date is today; no labelled expiry is assumed.</div>
+</div></div>
+<div class="col-12"><button class="btn btn-brand w-100">Add category</button></div></form></div></div></div>{% endif %}</div>{% endblock %}
+{% block scripts %}<script>
+(() => {
+  const toggle = document.getElementById('create_initial_batch');
+  const fields = document.getElementById('initial-batch-fields');
+  if (toggle && fields) toggle.addEventListener('change', () => { fields.hidden = !toggle.checked; });
+})();
+</script>{% endblock %}

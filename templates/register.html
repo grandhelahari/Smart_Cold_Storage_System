@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Register{% endblock %}
+{% block public %}<div class="auth-wrap"><div class="card auth-card" style="max-width:480px"><div class="card-b p-4">
+<h1 class="h4 text-center mb-3">Create your workspace</h1>
+{% with msgs = get_flashed_messages(with_categories=true) %}{% for cat, msg in msgs %}<div class="alert alert-{{ cat if cat in ['success','danger','warning','info'] else 'info' }} py-2">{{ msg }}</div>{% endfor %}{% endwith %}
+<form method="post" class="row g-2" novalidate>{{ m.csrf() }}
+{{ m.field('full_name','Full name',form,cols='col-12') }}{{ m.field('username','Username',form,required=True) }}{{ m.field('email','Email',form,'email',True) }}
+<div class="col-md-6"><label class="form-label">Password *</label><input type="password" name="password" class="form-control form-control-sm" required autocomplete="new-password"><div class="form-text">8+ characters, letters and a digit.</div></div>
+<div class="col-md-6"><label class="form-label">Confirm password *</label><input type="password" name="confirm" class="form-control form-control-sm" required autocomplete="new-password"></div>
+<div class="col-12"><button class="btn btn-brand w-100 mt-2">Register</button></div></form>
+<p class="text-center small mt-3 mb-0">Already registered? <a href="{{ url_for('auth.login') }}">Sign in</a></p>
+</div></div></div>{% endblock %}

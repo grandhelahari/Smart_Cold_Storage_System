@@ -1,0 +1,304 @@
+Table users {
+  id integer [pk, increment]
+  username varchar(40) [not null, unique]
+  email varchar(120) [not null, unique]
+  full_name varchar(120)
+  password_hash varchar(255) [not null]
+  role varchar(20) [not null]
+  workspace_id integer
+  prefs_json text
+  created_at datetime
+  last_login_at datetime
+}
+
+Table storage_rooms {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  code varchar(20) [not null]
+  name varchar(80) [not null]
+  temp_min float
+  temp_max float
+  hum_min float
+  hum_max float
+  is_active boolean
+}
+
+Table food_categories {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  name varchar(60) [not null]
+  temp_min float [not null]
+  temp_max float [not null]
+  hum_min float [not null]
+  hum_max float [not null]
+  reference_shelf_life_days integer
+}
+
+Table food_items {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  name varchar(80) [not null]
+  category_id integer [not null]
+}
+
+Table food_batches {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  batch_code varchar(40) [not null, unique]
+  item_id integer [not null]
+  room_id integer [not null]
+  quantity float [not null]
+  unit varchar(12) [not null]
+  storage_date date [not null]
+  expiry_date date
+  lifecycle varchar(15) [not null]
+  latest_class varchar(20)
+  qr_token varchar(64) [not null, unique]
+}
+
+Table batch_transfers {
+  id integer [pk, increment]
+  batch_id integer [not null]
+  from_room_id integer
+  to_room_id integer [not null]
+  user_id integer
+  at datetime
+}
+
+Table sensor_readings {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  room_id integer [not null]
+  recorded_at datetime [not null]
+  temperature_c float [not null]
+  humidity_pct float [not null]
+  source_type varchar(12) [not null]
+  simulator_run_id integer
+  quality_flag varchar(30)
+}
+
+Table datasets {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  name varchar(120) [not null]
+  version varchar(30) [not null]
+  source_type varchar(12)
+  is_synthetic boolean
+  raw_path varchar(300)
+  processed_path varchar(300)
+  rows_raw integer
+  rows_clean integer
+}
+
+Table preprocessing_runs {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  dataset_id integer [not null]
+  pipeline_version varchar(20) [not null]
+  config_json text
+  report_json text
+  status varchar(12)
+  created_at datetime
+}
+
+Table model_versions {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  version_tag varchar(30) [not null]
+  kind varchar(15)
+  algorithm varchar(40) [not null]
+  artifact_path varchar(300) [not null]
+  dataset_id integer
+  status varchar(12)
+  created_at datetime
+}
+
+Table spoilage_predictions {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  batch_id integer [not null]
+  room_id integer [not null]
+  predicted_class varchar(20)
+  risk_score float
+  confidence float
+  status varchar(20)
+  predicted_at datetime
+}
+
+Table shelf_life_predictions {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  batch_id integer [not null]
+  remaining_days float
+  predicted_at datetime
+}
+
+Table alerts {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  room_id integer
+  batch_id integer
+  alert_type varchar(20) [not null]
+  dedup_key varchar(120) [not null]
+  severity varchar(12) [not null]
+  state varchar(20) [not null]
+  first_seen datetime
+  last_seen datetime
+}
+
+Table alert_events {
+  id integer [pk, increment]
+  alert_id integer [not null]
+  user_id integer
+  event_type varchar(20) [not null]
+  old_state varchar(20)
+  new_state varchar(20)
+  at datetime
+}
+
+Table notifications {
+  id integer [pk, increment]
+  user_id integer [not null]
+  alert_id integer
+  message varchar(240)
+  severity varchar(12)
+  is_read boolean
+}
+
+Table simulator_runs {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  run_uid varchar(24) [not null, unique]
+  scenario varchar(40) [not null]
+  status varchar(12)
+  started_at datetime
+}
+
+Table threshold_configs {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  category_id integer [not null]
+  room_id integer
+  temp_min float [not null]
+  temp_max float [not null]
+  hum_min float [not null]
+  hum_max float [not null]
+  is_active boolean
+}
+
+Table threshold_history {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  threshold_id integer
+  category_name varchar(60)
+  action varchar(15) [not null]
+  reason varchar(240) [not null]
+  editor_id integer
+  at datetime
+}
+
+Table breach_states {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  room_id integer [not null]
+  metric varchar(12) [not null]
+  scope varchar(24) [not null]
+  active boolean
+}
+
+Table monitoring_heartbeats {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  room_id integer [not null, unique]
+  last_reading_at datetime
+  last_source varchar(12)
+}
+
+Table monitoring_events {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  room_id integer
+  batch_id integer
+  event_type varchar(30) [not null]
+  at datetime
+}
+
+Table whatif_scenarios {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  name varchar(100) [not null]
+  inputs_json text [not null]
+  outputs_json text [not null]
+  created_at datetime
+}
+
+Table verified_outcomes {
+  id integer [pk, increment]
+  owner_id integer [not null]
+  batch_id integer [not null]
+  prediction_id integer
+  outcome_class varchar(20) [not null]
+  inspected_at datetime [not null]
+}
+
+Table audit_log {
+  id integer [pk, increment]
+  owner_id integer
+  user_id integer
+  action varchar(40) [not null]
+  entity varchar(40)
+  entity_id integer
+  at datetime
+}
+
+Ref: users.workspace_id > users.id
+Ref: storage_rooms.owner_id > users.id
+Ref: food_categories.owner_id > users.id
+Ref: food_items.owner_id > users.id
+Ref: food_items.category_id > food_categories.id
+Ref: food_batches.owner_id > users.id
+Ref: food_batches.item_id > food_items.id
+Ref: food_batches.room_id > storage_rooms.id
+Ref: batch_transfers.batch_id > food_batches.id
+Ref: batch_transfers.from_room_id > storage_rooms.id
+Ref: batch_transfers.to_room_id > storage_rooms.id
+Ref: batch_transfers.user_id > users.id
+Ref: sensor_readings.owner_id > users.id
+Ref: sensor_readings.room_id > storage_rooms.id
+Ref: sensor_readings.simulator_run_id > simulator_runs.id
+Ref: datasets.owner_id > users.id
+Ref: preprocessing_runs.owner_id > users.id
+Ref: preprocessing_runs.dataset_id > datasets.id
+Ref: model_versions.owner_id > users.id
+Ref: model_versions.dataset_id > datasets.id
+Ref: spoilage_predictions.owner_id > users.id
+Ref: spoilage_predictions.batch_id > food_batches.id
+Ref: spoilage_predictions.room_id > storage_rooms.id
+Ref: shelf_life_predictions.owner_id > users.id
+Ref: shelf_life_predictions.batch_id > food_batches.id
+Ref: alerts.owner_id > users.id
+Ref: alerts.room_id > storage_rooms.id
+Ref: alerts.batch_id > food_batches.id
+Ref: alert_events.alert_id > alerts.id
+Ref: alert_events.user_id > users.id
+Ref: notifications.user_id > users.id
+Ref: notifications.alert_id > alerts.id
+Ref: simulator_runs.owner_id > users.id
+Ref: threshold_configs.owner_id > users.id
+Ref: threshold_configs.category_id > food_categories.id
+Ref: threshold_configs.room_id > storage_rooms.id
+Ref: threshold_history.owner_id > users.id
+Ref: threshold_history.editor_id > users.id
+Ref: breach_states.owner_id > users.id
+Ref: breach_states.room_id > storage_rooms.id
+Ref: monitoring_heartbeats.owner_id > users.id
+Ref: monitoring_heartbeats.room_id > storage_rooms.id
+Ref: monitoring_events.owner_id > users.id
+Ref: monitoring_events.room_id > storage_rooms.id
+Ref: monitoring_events.batch_id > food_batches.id
+Ref: whatif_scenarios.owner_id > users.id
+Ref: verified_outcomes.owner_id > users.id
+Ref: verified_outcomes.batch_id > food_batches.id
+Ref: verified_outcomes.prediction_id > spoilage_predictions.id
+Ref: audit_log.owner_id > users.id
+Ref: audit_log.user_id > users.id

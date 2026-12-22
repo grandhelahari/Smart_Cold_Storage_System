@@ -1,0 +1,21 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}{{ room.name }}{% endblock %}
+{% block content %}<div class="d-flex justify-content-between flex-wrap gap-2 mb-3"><div><h1 class="h4 mb-0">{{ room.name }} <small class="text-muted">{{ room.code }}</small></h1><span>{{ m.health_badge(health.health.state, health.health.label) }}</span></div>
+{% if current_user.can_write %}<div class="d-flex gap-2"><a class="btn btn-sm btn-outline-secondary" href="{{ url_for('core.room_edit', room_id=room.id) }}">Edit</a>
+<form method="post" action="{{ url_for('core.room_delete', room_id=room.id) }}" data-confirm="Delete this room?">{{ m.csrf() }}<button class="btn btn-sm btn-outline-danger">Delete</button></form></div>{% endif %}</div>
+<div class="row g-3 mb-3">
+<div class="col-lg-4"><div class="card h-100"><div class="card-h">Latest reading</div><div class="card-b">{% if last %}
+<div class="fs-3 fw-bold">{{ last.temperature_c }} °C · {{ last.humidity_pct }} %</div>{{ m.src_badge(last.source_type) }} <span class="small text-muted">{{ last.recorded_at|dt }}</span>
+{% if thr %}<div class="mt-2 small">Temperature: <b>{{ thr.temperature.state.replace('_',' ') }}</b>{% if thr.temperature.deviation %} (by {{ thr.temperature.deviation }} °C){% endif %}<br>Humidity: <b>{{ thr.humidity.state.replace('_',' ') }}</b>{% if thr.humidity.deviation %} (by {{ thr.humidity.deviation }} %){% endif %}</div>{% endif %}
+{% else %}{{ m.empty('No readings for this room yet.') }}{% endif %}
+<div class="small mt-2">{% for k,v in counts.items() if v %}{{ m.status_badge(k if k!='Unknown' else None) }} {{ v }} {% endfor %}</div></div></div></div>
+<div class="col-lg-8"><div class="card h-100"><div class="card-h">History <select id="rdays" class="form-select form-select-sm w-auto"><option value="1">24 h</option><option value="7" selected>7 days</option><option value="30">30 days</option></select></div><div class="card-b"><div class="chart-box"><canvas id="roomChart"></canvas></div><div class="small text-muted" id="roomSrc"></div></div></div></div></div>
+<div class="row g-3"><div class="col-lg-6"><div class="card"><div class="card-h">Batches in this room</div><div class="table-responsive"><table class="table table-compact mb-0"><tbody>
+{% for b in batches %}<tr><td><a href="{{ url_for('core.batch_detail', batch_id=b.id) }}">{{ b.batch_code }}</a> {{ b.item.name }}</td><td>{{ m.status_badge(b.effective_class) }}</td></tr>{% else %}<tr><td>{{ m.empty('No batches stored here.') }}</td></tr>{% endfor %}</tbody></table></div></div></div>
+<div class="col-lg-6"><div class="card"><div class="card-h">Recent alerts</div><div class="table-responsive"><table class="table table-compact mb-0"><tbody>
+{% for a in alerts %}<tr><td>{{ m.sev_badge(a.severity) }}</td><td><a href="{{ url_for('monitoring.alert_detail', alert_id=a.id) }}">{{ a.title }}</a><div class="small text-muted">{{ a.state }} · {{ a.last_seen|dt }}</div></td></tr>{% else %}<tr><td>{{ m.empty('No alerts for this room.') }}</td></tr>{% endfor %}</tbody></table></div></div></div></div>{% endblock %}
+{% block scripts %}<script>
+async function loadRoom(){const d=await api('/api/rooms/{{ room.id }}/series?days='+document.getElementById('rdays').value);
+const rooms=d.rooms[{{ room.name|tojson }}]||{temperature:[],humidity:[]};
+lineChart('roomChart',d.labels,[{label:'Temperature °C',data:rooms.temperature,color:'#0b6f7c'},{label:'Humidity %',data:rooms.humidity,color:'#6b4bd1',dash:[4,3]}],'value');
+document.getElementById('roomSrc').textContent=d.n_readings?('Data sources in range: '+d.sources.join(', ')+' ('+d.n_readings+' readings)'):'';}
+document.getElementById('rdays').addEventListener('change',loadRoom);document.addEventListener('DOMContentLoaded',loadRoom);</script>{% endblock %}

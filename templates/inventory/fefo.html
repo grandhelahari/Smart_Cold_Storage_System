@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}FEFO{% endblock %}
+{% block content %}<h1 class="h4 mb-1">FEFO recommendations</h1><p class="text-muted small">First-Expiring-First-Out: a transparent rule ordering batches in storage by their <b>known</b> expiry date. This is a rule, not an AI prediction. Batches without an expiry date cannot be ranked and are listed last.</p>
+<div class="card"><div class="table-responsive"><table class="table table-compact mb-0"><thead><tr><th>#</th><th>Batch</th><th>Food</th><th>Room</th><th>Expiry</th><th>Days left</th><th>Latest prediction</th><th>Note</th></tr></thead><tbody>
+{% for r in rows %}{% set b = r.obj %}{% set d = days_to_expiry(b.expiry_date, today) %}<tr><td>{{ r.fefo_rank }}</td><td><a href="{{ url_for('core.batch_detail', batch_id=b.id) }}">{{ b.batch_code }}</a></td><td>{{ b.item.name }}</td><td>{{ b.room.code }}</td><td>{{ b.expiry_date|dt }}</td>
+<td>{% if d is none %}—{% else %}<span class="badge-s {{ 'b-spoiled' if d<0 else 'b-risk' if d<=3 else 'b-fresh' }}">{{ d }}</span>{% endif %}</td><td>{{ m.status_badge(b.effective_class) }}</td><td class="small text-muted">{{ r.fefo_note }}</td></tr>
+{% else %}<tr><td colspan="8">{{ m.empty('No batches in storage.') }}</td></tr>{% endfor %}</tbody></table></div></div>{% endblock %}

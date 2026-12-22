@@ -1,0 +1,39 @@
+:root{--ink:#0e2a35;--muted:#5b7480;--bg:#eef5f7;--card:#fff;--line:#d9e6ea;--brand:#0b6f7c;--brand-2:#0fa3b1;
+--fresh:#1f9d55;--risk:#e8890c;--spoiled:#d63a3a;--unknown:#7b8a93;--side:#0a2f3a;--side-ink:#cfe6ea}
+[data-theme=dark]{--ink:#e6f1f4;--muted:#9bb3bc;--bg:#0b1a20;--card:#12272f;--line:#244049;--brand:#35c2d1;--brand-2:#35c2d1;--side:#071a20}
+body{background:var(--bg);color:var(--ink);font-size:.93rem}
+a{color:var(--brand)} .text-muted{color:var(--muted)!important}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:248px;background:var(--side);color:var(--side-ink);position:sticky;top:0;height:100vh;overflow-y:auto;flex:0 0 248px;padding:.9rem .6rem}
+.sidebar .brand{display:flex;gap:.55rem;align-items:center;color:#fff;font-weight:700;padding:.3rem .6rem 1rem;text-decoration:none;line-height:1.1}
+.sidebar .brand i{font-size:1.6rem;color:#6fe3ee}
+.sidebar .grp{font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;color:#76a2ac;margin:.9rem .7rem .25rem}
+.sidebar a.nav-i{display:flex;align-items:center;gap:.55rem;color:var(--side-ink);text-decoration:none;padding:.42rem .7rem;border-radius:.5rem;font-size:.9rem}
+.sidebar a.nav-i:hover{background:rgba(255,255,255,.08)} .sidebar a.nav-i.active{background:var(--brand);color:#fff}
+.main{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{background:var(--card);border-bottom:1px solid var(--line);padding:.5rem 1rem;display:flex;align-items:center;gap:.75rem;position:sticky;top:0;z-index:20}
+.content{padding:1.1rem;max-width:1500px;width:100%}
+.card{background:var(--card);border:1px solid var(--line);border-radius:.8rem;box-shadow:0 1px 2px rgba(10,47,58,.05)}
+.card-h{padding:.65rem .95rem;border-bottom:1px solid var(--line);font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:.5rem;flex-wrap:wrap}
+.card-b{padding:.95rem}
+.kpi{display:flex;gap:.75rem;align-items:center}.kpi .ico{width:2.6rem;height:2.6rem;border-radius:.7rem;display:grid;place-items:center;font-size:1.3rem;background:rgba(15,163,177,.14);color:var(--brand)}
+.kpi .v{font-size:1.55rem;font-weight:700;line-height:1}.kpi .l{color:var(--muted);font-size:.8rem}
+.badge-s{display:inline-block;padding:.18rem .55rem;border-radius:999px;font-size:.74rem;font-weight:600;color:#fff;white-space:nowrap}
+.b-fresh{background:var(--fresh)}.b-risk{background:var(--risk)}.b-spoiled{background:var(--spoiled)}.b-unknown{background:var(--unknown)}
+.b-src{background:transparent;border:1px solid currentColor}.src-manual{color:#6b4bd1}.src-simulated{color:#0b7fb3}.src-imported{color:#8a6d00}.src-what_if{color:#a03a8a}
+.sev-Low{background:#4f9bd1}.sev-Medium{background:var(--risk)}.sev-High{background:#d9531e}.sev-Critical{background:var(--spoiled)}
+.table{--bs-table-bg:transparent;color:var(--ink)} .table thead th{font-size:.74rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.table-compact td,.table-compact th{padding:.4rem .55rem}
+.chart-box{position:relative;height:260px}.chart-box.sm{height:200px}
+.empty{padding:1.6rem;text-align:center;color:var(--muted)}
+.simbanner{background:#e3f4fb;border:1px solid #b6def0;color:#0a5a7e;border-radius:.6rem;padding:.4rem .7rem;font-size:.82rem}
+.form-label{font-weight:600;font-size:.82rem;margin-bottom:.2rem}
+.pulse{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--fresh);box-shadow:0 0 0 0 rgba(31,157,85,.6);animation:p 1.6s infinite}
+@keyframes p{70%{box-shadow:0 0 0 .5rem rgba(31,157,85,0)}100%{box-shadow:0 0 0 0 rgba(31,157,85,0)}}
+.tl{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1rem}.tl .e{position:relative;padding:.25rem 0 .6rem}
+.tl .e:before{content:"";position:absolute;left:-1.37rem;top:.55rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-2);border:2px solid var(--card)}
+.tl .e.warning:before,.tl .e.High:before{background:var(--risk)}.tl .e.Critical:before{background:var(--spoiled)}
+.metric-bar{height:.5rem;border-radius:99px;background:var(--line);overflow:hidden}.metric-bar>span{display:block;height:100%}
+@media(max-width:991px){.sidebar{position:fixed;left:-260px;z-index:50;transition:left .2s;height:100%}.sidebar.open{left:0}.content{padding:.7rem}}
+@media(min-width:992px){#menuBtn{display:none}}
+@media print{.sidebar,.topbar,.no-print{display:none!important}}

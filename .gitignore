@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Local database
+instance/*.db
+
+# User-specific trained models
+ml_models/artifacts/
+
+# Processed datasets
+datasets/processed/*.csv
+
+# Generated files
+generated/reports/*
+generated/qr_codes/*

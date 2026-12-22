@@ -1,0 +1,22 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Monitoring{% endblock %}
+{% block content %}<h1 class="h4 mb-1">Monitoring & readings</h1><p class="text-muted small">Every value shows where it came from. Missing or stale data is shown as such and is <b>never</b> treated as safe.</p>
+<div class="row g-3 mb-3"><div class="col-lg-7"><div class="card h-100"><div class="card-h">Room monitoring health <button class="btn btn-sm btn-outline-secondary" onclick="location.reload()"><i class="bi bi-arrow-repeat"></i></button></div>
+<div class="table-responsive"><table class="table table-compact mb-0"><thead><tr><th>Room</th><th>State</th><th>Last reading</th><th>Source</th><th>Breaches</th></tr></thead><tbody>
+{% for h in health %}<tr><td><a href="{{ url_for('core.room_detail', room_id=h.room.id) }}">{{ h.room.code }}</a> {{ h.room.name }}</td><td>{{ m.health_badge(h.health.state, h.health.label) }}</td><td class="small">{{ h.last_reading_at|dt('%Y-%m-%d %H:%M:%S') }}{% if h.health.age_seconds is not none %}<div class="text-muted">{{ (h.health.age_seconds/60)|round(1) }} min ago</div>{% endif %}</td><td>{{ m.src_badge(h.last_source) }}</td><td>{{ h.active_breaches or '—' }}</td></tr>
+{% else %}<tr><td colspan="5">{{ m.empty('No rooms yet.', url_for('core.room_new'), 'Add a room') }}</td></tr>{% endfor %}</tbody></table></div></div></div>
+<div class="col-lg-5"><div class="card h-100"><div class="card-h">Manual observation <span class="badge-s b-src src-manual">MANUAL</span></div><div class="card-b">
+{% if current_user.can_write and rooms %}<form method="post" action="{{ url_for('monitoring.add_reading') }}" class="row g-2">{{ m.csrf() }}
+<div class="col-12"><select name="room_id" class="form-select form-select-sm" required>{% for r in rooms %}<option value="{{ r.id }}">{{ r.code }} · {{ r.name }}</option>{% endfor %}</select></div>
+<div class="col-6"><input class="form-control form-control-sm" name="temperature" type="number" step="0.01" placeholder="Temperature" required></div>
+<div class="col-6"><select name="unit" class="form-select form-select-sm"><option>C</option><option>F</option><option>K</option></select></div>
+<div class="col-6"><input class="form-control form-control-sm" name="humidity" type="number" step="0.1" min="0" max="100" placeholder="Humidity %" required></div>
+<div class="col-6"><input class="form-control form-control-sm" name="recorded_at" type="datetime-local" value="{{ now_local }}" required></div>
+<div class="col-12"><input class="form-control form-control-sm" name="notes" placeholder="Notes (optional)" maxlength="240"></div>
+<div class="col-12"><button class="btn btn-brand w-100">Save observation</button></div></form>
+<div class="form-text mt-1">Fahrenheit/Kelvin are converted to °C; the original value is kept.</div>{% else %}{{ m.empty('Add a room to record observations.') }}{% endif %}</div></div></div></div>
+<div class="card mb-3"><div class="card-h">Import historical CSV readings</div><div class="card-b">
+{% if current_user.can_write %}<form method="post" action="{{ url_for('monitoring.import_readings') }}" enctype="multipart/form-data" class="row g-2">{{ m.csrf() }}
+<div class="col-md-8"><input class="form-control form-control-sm" type="file" name="file" accept=".csv,text/csv" required></div>
+<div class="col-md-4"><button class="btn btn-brand w-100">Import CSV</button></div></form>
+<div class="form-text mt-2">Required columns: <code>room_code, recorded_at, temperature_c, humidity_pct</code>.</div>{% else %}{{ m.empty('You have read-only access.') }}{% endif %}</div></div>
+{% endblock %}

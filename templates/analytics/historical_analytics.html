@@ -1,0 +1,31 @@
+{% extends 'base.html' %}{% import 'macros.html' as m %}{% block title %}Analytics{% endblock %}
+{% block content %}<h1 class="h4 mb-3">Historical analytics</h1>
+<form class="card mb-3" id="af"><div class="card-b row g-2">
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="days"><option value="7">Last 7 days</option><option value="30" selected>Last 30 days</option><option value="90">Last 90 days</option><option value="365">Last year</option></select></div>
+<div class="col-6 col-md-2"><input class="form-control form-control-sm" type="date" name="date_from" title="From"></div><div class="col-6 col-md-2"><input class="form-control form-control-sm" type="date" name="date_to" title="To"></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="bucket"><option value="hour">Hourly</option><option value="day" selected>Daily</option><option value="week">Weekly</option><option value="month">Monthly</option></select></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="room_id"><option value="">All rooms</option>{% for r in rooms %}<option value="{{ r.id }}">{{ r.code }}</option>{% endfor %}</select></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="category_id"><option value="">All categories</option>{% for c in cats %}<option value="{{ c.id }}">{{ c.name }}</option>{% endfor %}</select></div>
+<div class="col-6 col-md-3"><select class="form-select form-select-sm" name="batch_id"><option value="">All batches</option>{% for b in batches %}<option value="{{ b.id }}">{{ b.batch_code }}</option>{% endfor %}</select></div>
+<div class="col-6 col-md-2"><select class="form-select form-select-sm" name="source"><option value="">All sources</option><option value="manual">Manual</option><option value="simulated">Simulated</option><option value="imported">Imported</option></select></div>
+<div class="col-12 col-md-2"><button class="btn btn-sm btn-brand w-100">Apply</button></div></div></form>
+<div class="small text-muted mb-2" id="meta"></div>
+<div class="row g-3"><div class="col-lg-6"><div class="card"><div class="card-h">Temperature trend</div><div class="card-b"><div class="chart-box"><canvas id="cT"></canvas></div></div></div></div>
+<div class="col-lg-6"><div class="card"><div class="card-h">Humidity trend</div><div class="card-b"><div class="chart-box"><canvas id="cH"></canvas></div></div></div></div>
+<div class="col-lg-6"><div class="card"><div class="card-h">Predicted spoilage class over time</div><div class="card-b"><div class="chart-box"><canvas id="cS"></canvas></div></div></div></div>
+<div class="col-lg-6"><div class="card"><div class="card-h">Alerts over time</div><div class="card-b"><div class="chart-box"><canvas id="cA"></canvas></div></div></div></div>
+<div class="col-lg-6"><div class="card"><div class="card-h">Batches added (inventory trend)</div><div class="card-b"><div class="chart-box sm"><canvas id="cI"></canvas></div></div></div></div>
+<div class="col-lg-6"><div class="card"><div class="card-h">Category status (batches in storage)</div><div class="card-b"><div class="chart-box sm"><canvas id="cC"></canvas></div></div></div></div>
+<div class="col-12"><div class="card"><div class="card-h">Room comparison</div><div class="table-responsive"><table class="table table-compact mb-0" id="roomTbl"><thead><tr><th>Room</th><th>Readings</th><th>Avg °C</th><th>Min</th><th>Max</th><th>Avg %RH</th><th>% outside room range</th><th>Alerts</th><th>Batches</th></tr></thead><tbody></tbody></table></div></div></div></div>{% endblock %}
+{% block scripts %}<script>
+async function load(){const q=new URLSearchParams(new FormData(document.getElementById('af')));[...q.keys()].forEach(k=>{if(!q.get(k))q.delete(k)});
+try{const d=await api('/api/analytics?'+q);
+document.getElementById('meta').textContent='Range '+d.range.start+' → '+d.range.end+' · '+d.climate.n_readings+' readings · sources: '+(d.climate.sources.join(', ')||'none');
+lineChart('cT',d.climate.labels,climateSeries(d.climate.rooms,'temperature'),'°C');lineChart('cH',d.climate.labels,climateSeries(d.climate.rooms,'humidity'),'% RH');
+barChart('cS',d.spoilage.labels,Object.entries(d.spoilage.series).map(([k,v])=>({label:k,data:v,color:STATUS_COLORS[k]})),true);
+barChart('cA',d.alerts.labels,Object.entries(d.alerts.series).map(([k,v])=>({label:k,data:v,color:SEV_COLORS[k]})),true);
+barChart('cI',d.inventory.labels,[{label:'Batches added',data:d.inventory.values}]);
+barChart('cC',d.categories.map(c=>c.category),['Fresh','At Risk','Spoiled','Unknown'].map(k=>({label:k,data:d.categories.map(c=>c[k]),color:STATUS_COLORS[k]})),true);
+const tb=document.querySelector('#roomTbl tbody');tb.innerHTML=d.rooms.map(r=>`<tr><td>${r.code} · ${r.room}</td><td>${r.n}</td><td>${r.avg_temp??'—'}</td><td>${r.min_temp??'—'}</td><td>${r.max_temp??'—'}</td><td>${r.avg_hum??'—'}</td><td>${r.pct_outside_room_range??'—'}</td><td>${r.alerts}</td><td>${r.batches_in_storage}</td></tr>`).join('')||'<tr><td colspan=9 class="empty">No rooms.</td></tr>';
+}catch(e){document.getElementById('meta').textContent='Could not load analytics: '+e.message;}}
+document.getElementById('af').addEventListener('submit',e=>{e.preventDefault();load()});document.addEventListener('DOMContentLoaded',load);</script>{% endblock %}
