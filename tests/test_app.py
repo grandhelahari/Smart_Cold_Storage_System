@@ -6,10 +6,38 @@ from io import BytesIO
 import pytest
 
 from app import create_app
-from config import TestConfig
+from config import TestConfig, _database_uri
 from database.models import (Alert, FoodBatch, SensorReading, SimulatorRun, SpoilagePrediction, StorageRoom,
                              User, WhatIfScenario, utcnow)
 from extensions import db
+
+
+@pytest.mark.parametrize(
+    ("database_url", "expected"),
+    [
+        ("postgres://db.example/app", "postgresql+psycopg://db.example/app"),
+        ("postgresql://db.example/app", "postgresql+psycopg://db.example/app"),
+        ("sqlite:///local.db", "sqlite:///local.db"),
+    ],
+)
+def test_database_uri_supports_railway_postgres(monkeypatch, database_url, expected):
+    monkeypatch.setenv("DATABASE_URL", database_url)
+    assert _database_uri() == expected
+
+
+def test_sqlite_database_parent_is_created(tmp_path):
+    database_path = tmp_path / "new" / "nested" / "cold_storage.db"
+
+    class Cfg(TestConfig):
+        SQLALCHEMY_DATABASE_URI = f"sqlite:///{database_path}"
+        UPLOAD_DIR = tmp_path / "raw"
+        PROCESSED_DIR = tmp_path / "processed"
+        MODEL_DIR = tmp_path / "models"
+        QR_DIR = tmp_path / "qr"
+        REPORT_DIR = tmp_path / "reports"
+
+    create_app(Cfg)
+    assert database_path.is_file()
 
 
 @pytest.fixture()

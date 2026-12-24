@@ -89,15 +89,23 @@ Provides the authenticated entry point for the application.
 
 ```bash
 python -m venv .venv
-.venv\Scripts\activate
+source .venv/bin/activate
 pip install -r requirements.txt
-copy .env.example .env
 python app.py
 ```
 
 Open `http://127.0.0.1:5000`.
 
 For an existing SQLite database, application startup safely adds the `users.workspace_id` column when missing and assigns existing users to their own workspace.
+
+### Railway deployment
+
+Deploy this repository as a Python service. `Procfile` starts Gunicorn on Railway's
+`PORT`; no `package.json` is needed. Set a strong `SECRET_KEY` in the service variables.
+For persistent application data, add a Railway PostgreSQL service and set the app's
+`DATABASE_URL` to that service's `DATABASE_URL`. PostgreSQL URLs are normalized to the
+included psycopg driver automatically. The local SQLite fallback is intended for
+development; Railway's local filesystem is ephemeral.
 
 ## 7. Testing
 

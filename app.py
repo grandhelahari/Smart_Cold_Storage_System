@@ -1,7 +1,9 @@
 """Smart Cold Storage Flask application."""
+import os
 from pathlib import Path
 
 from flask import Flask, g
+from sqlalchemy import inspect, make_url
 
 from config import Config
 from database.db_operations import export_schema
@@ -12,26 +14,36 @@ from routes import register_blueprints
 
 def _ensure_workspace_column():
     """Add the workspace column to databases created by older releases."""
-    with db.engine.connect() as connection:
-        columns = {
-            row[1] for row in connection.exec_driver_sql("PRAGMA table_info(users)").fetchall()
-        }
+    with db.engine.begin() as connection:
+        inspector = inspect(connection)
+        if "users" not in inspector.get_table_names():
+            return
+        columns = {column["name"] for column in inspector.get_columns("users")}
         if "workspace_id" not in columns:
             connection.exec_driver_sql(
                 "ALTER TABLE users ADD COLUMN workspace_id INTEGER REFERENCES users(id)"
             )
+        indexes = {index["name"] for index in inspect(connection).get_indexes("users")}
+        if "ix_users_workspace_id" not in indexes:
             connection.exec_driver_sql(
                 "CREATE INDEX IF NOT EXISTS ix_users_workspace_id ON users(workspace_id)"
             )
         connection.exec_driver_sql(
             "UPDATE users SET workspace_id = id WHERE workspace_id IS NULL"
         )
-        connection.commit()
 
 
 def create_app(config_object=None):
     app = Flask(__name__)
     app.config.from_object(config_object or Config)
+
+    database_url = make_url(app.config["SQLALCHEMY_DATABASE_URI"])
+    if database_url.get_backend_name() == "sqlite" and database_url.database not in (
+        None, "", ":memory:"
+    ):
+        Path(database_url.database).expanduser().resolve().parent.mkdir(
+            parents=True, exist_ok=True
+        )
 
     db.init_app(app)
     csrf.init_app(app)
@@ -78,4 +90,8 @@ app = create_app()
 
 
 if __name__ == "__main__":
-    app.run(host="127.0.0.1", port=5000, debug=True)
+    app.run(
+        host="0.0.0.0",
+        port=int(os.environ.get("PORT", "5000")),
+        debug=False,
+    )
