@@ -27,7 +27,9 @@ a{color:var(--brand)} .text-muted{color:var(--muted)!important}
 .chart-box{position:relative;height:260px}.chart-box.sm{height:200px}
 .empty{padding:1.6rem;text-align:center;color:var(--muted)}
 .simbanner{background:#e3f4fb;border:1px solid #b6def0;color:#0a5a7e;border-radius:.6rem;padding:.4rem .7rem;font-size:.82rem}
+.form-label,.form-check-label{color:var(--ink)}
 .form-label{font-weight:600;font-size:.82rem;margin-bottom:.2rem}
+.form-control::placeholder{color:var(--muted);opacity:1}
 .pulse{display:inline-block;width:.6rem;height:.6rem;border-radius:50%;background:var(--fresh);box-shadow:0 0 0 0 rgba(31,157,85,.6);animation:p 1.6s infinite}
 @keyframes p{70%{box-shadow:0 0 0 .5rem rgba(31,157,85,0)}100%{box-shadow:0 0 0 0 rgba(31,157,85,0)}}
 .tl{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1rem}.tl .e{position:relative;padding:.25rem 0 .6rem}
