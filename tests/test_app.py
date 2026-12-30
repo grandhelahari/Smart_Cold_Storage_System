@@ -230,6 +230,50 @@ def test_inventory_hides_add_batch_cta_but_creation_route_remains(client):
     assert client.get("/inventory/new").status_code == 200
 
 
+def test_qr_url_uses_public_base_url_and_proxy_headers(client, app, monkeypatch):
+    add_room(client)
+    add_batch(client, app)
+    with app.app_context():
+        batch = FoodBatch.query.first()
+        bid, token = batch.id, batch.qr_token
+
+    captured = {}
+
+    def capture(url):
+        captured["url"] = url
+        return b"png"
+
+    monkeypatch.setattr("routes.qr.make_qr_png", capture)
+    app.config["PUBLIC_BASE_URL"] = "https://public.example/"
+    response = client.get(
+        f"/qr/{bid}.png",
+        headers={
+            "X-Forwarded-Proto": "http",
+            "X-Forwarded-Host": "internal.example",
+        },
+    )
+    assert response.status_code == 200
+    assert captured["url"] == f"https://public.example/b/{token}"
+
+    app.config["PUBLIC_BASE_URL"] = ""
+    captured.clear()
+    response = client.get(
+        f"/qr/{bid}.png",
+        headers={
+            "X-Forwarded-Proto": "https",
+            "X-Forwarded-Host": "web-production-87d3e145.up.railway.app",
+        },
+    )
+    assert response.status_code == 200
+    assert captured["url"] == f"https://web-production-87d3e145.up.railway.app/b/{token}"
+
+
+def test_invalid_batch_token_shows_clear_not_found_page(app):
+    response = app.test_client().get("/b/not-a-real-token")
+    assert response.status_code == 404
+    assert b"Batch not found" in response.data
+
+
 def test_users_cannot_see_each_others_records(client, app):
     add_room(client)
     add_batch(client, app)

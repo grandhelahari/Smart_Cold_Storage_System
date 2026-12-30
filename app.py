@@ -4,6 +4,7 @@ from pathlib import Path
 
 from flask import Flask, g
 from sqlalchemy import inspect, make_url
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 from config import Config
 from database.db_operations import export_schema
@@ -36,6 +37,14 @@ def _ensure_workspace_column():
 def create_app(config_object=None):
     app = Flask(__name__)
     app.config.from_object(config_object or Config)
+    app.wsgi_app = ProxyFix(
+        app.wsgi_app,
+        x_for=0,
+        x_proto=1,
+        x_host=1,
+        x_port=0,
+        x_prefix=0,
+    )
 
     database_url = make_url(app.config["SQLALCHEMY_DATABASE_URI"])
     if database_url.get_backend_name() == "sqlite" and database_url.database not in (
