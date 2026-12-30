@@ -20,6 +20,7 @@ def _database_uri():
 
 class Config:
     SECRET_KEY = os.environ.get("SECRET_KEY", "dev-change-me")
+    PUBLIC_BASE_URL = os.environ.get("PUBLIC_BASE_URL", "").strip()
     SQLALCHEMY_DATABASE_URI = _database_uri()
     SQLALCHEMY_TRACK_MODIFICATIONS = False
     PERMANENT_SESSION_LIFETIME = timedelta(days=7)
