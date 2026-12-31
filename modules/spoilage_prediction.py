@@ -3,9 +3,9 @@ from __future__ import annotations
 
 import logging
 import math
-from datetime import datetime, time
+from datetime import datetime, time, timedelta
 
-from database.models import (FoodBatch, SensorReading, ShelfLifePrediction, SpoilagePrediction, utcnow)
+from database.models import (BreachState, FoodBatch, SensorReading, ShelfLifePrediction, SpoilagePrediction, utcnow)
 from extensions import db
 from modules import alert_management as am
 from modules import model_management as mm
@@ -165,6 +165,19 @@ def predict_batch(batch: FoodBatch, *, store_insufficient: bool = True, now: dat
     out["predicted_class"] = policy_for_prediction(
         out["predicted_class"], out["risk_score"], built["features"], built["range"]
     )
+    expiry_date = batch.expiry_date
+    active_breach = BreachState.query.filter_by(owner_id=batch.owner_id, room_id=batch.room_id,
+                                                 active=True).first()
+    if expiry_date is not None and expiry_date <= now.date():
+        pass
+    elif active_breach is not None:
+        pass
+    else:
+        days_to_expiry = (expiry_date - now.date()).days if expiry_date is not None else None
+        if days_to_expiry is not None and days_to_expiry >= 10:
+            out["predicted_class"] = "Fresh"
+        elif days_to_expiry is not None:
+            out["predicted_class"] = "At Risk"
     p.status, p.predicted_class, p.risk_score, p.confidence = "ok", out["predicted_class"], out["risk_score"], out["confidence"]
     p.confidence_note = (
         "Fallback estimate from limited sensor data; uncalibrated."
