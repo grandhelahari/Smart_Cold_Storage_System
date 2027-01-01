@@ -20,6 +20,14 @@ def parse_range(days: int | None = None, start: str | None = None, end: str | No
     try:
         e = datetime.strptime(end, "%Y-%m-%d") + timedelta(days=1) if end else now + timedelta(minutes=1)
         s = datetime.strptime(start, "%Y-%m-%d") if start else e - timedelta(days=days or 7)
+        if not start and not end:
+            period = days or 7
+            if period == 1:
+                s = now - timedelta(days=1)
+                e = now
+            else:
+                e = datetime.combine(now.date(), datetime.min.time()) + timedelta(days=1)
+                s = e - timedelta(days=period)
     except ValueError:
         e, s = now + timedelta(minutes=1), now - timedelta(days=days or 7)
     if s >= e:
@@ -76,6 +84,12 @@ def climate_trend(owner_id, start, end, bucket="day", room_id=None, source=None,
     else:
         out = {"All rooms": agg.set_index("timestamp")}
     idx = sorted(set().union(*[set(v.index) for v in out.values()]))
+    if freq == "D":
+        range_start = start.normalize() if hasattr(start, "normalize") else pd.Timestamp(start).normalize()
+        range_end = end.normalize() if hasattr(end, "normalize") else pd.Timestamp(end).normalize()
+        if range_end > range_start:
+            range_end = range_end - pd.Timedelta(days=1)
+        idx = list(pd.date_range(range_start, range_end, freq="D"))
     fmt = (lambda t: t.strftime("%m-%d %H:00")) if freq == "h" else (lambda t: _label(t, bucket))
     labels = [fmt(t) for t in idx]
     rooms = {}

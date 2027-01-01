@@ -1,6 +1,6 @@
 """Integration tests (Flask test client + SQLite in a temp dir).
 Run with:  pytest -q"""
-from datetime import timedelta
+from datetime import datetime, timedelta
 from io import BytesIO
 
 import pytest
@@ -38,6 +38,34 @@ def test_sqlite_database_parent_is_created(tmp_path):
 
     create_app(Cfg)
     assert database_path.is_file()
+
+
+def test_dashboard_seven_day_chart_has_exactly_seven_labels(client, app, monkeypatch):
+    from modules import analytics
+
+    fixed_now = datetime(2027, 1, 7, 12, 0, 0)
+    monkeypatch.setattr(analytics, "utcnow", lambda: fixed_now)
+    add_room(client)
+
+    with app.app_context():
+        room = StorageRoom.query.first()
+        owner_id = room.owner_id
+        for days_ago in range(6, -1, -1):
+            db.session.add(SensorReading(
+                owner_id=owner_id,
+                room_id=room.id,
+                recorded_at=fixed_now - timedelta(days=days_ago),
+                temperature_c=2.0,
+                humidity_pct=85.0,
+                source_type="manual",
+            ))
+        db.session.commit()
+
+    response = client.get("/api/dashboard/charts?days=7&source=manual")
+    assert response.status_code == 200
+    data = response.get_json()
+    assert len(data["climate"]["labels"]) == 7
+    assert data["range"]["days"] == 7
 
 
 @pytest.fixture()
@@ -363,13 +391,25 @@ def test_alert_lifecycle_and_history(client, app):
                                               "recorded_at": (utcnow() - timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M")})
     with app.app_context():
         aid = Alert.query.first().id
-    assert client.get(f"/alerts/{aid}").status_code == 200
+    detail = client.get(f"/alerts/{aid}")
+    assert detail.status_code == 200
+    assert b"Assigned to" in detail.data
+    assert b"Assign to me" in detail.data
+    client.post(f"/alerts/{aid}/action", data={"action": "assign", "assignee": "me"})
+    with app.app_context():
+        assert db.session.get(Alert, aid).assigned_to is not None
+    client.post(f"/alerts/{aid}/action", data={"action": "assign"})
+    with app.app_context():
+        assert db.session.get(Alert, aid).assigned_to is None
     client.post(f"/alerts/{aid}/action", data={"action": "transition", "new_state": "Acknowledged", "note": "on it"})
     client.post(f"/alerts/{aid}/action", data={"action": "transition", "new_state": "Closed"})   # illegal jump
     with app.app_context():
         a = db.session.get(Alert, aid)
         assert a.state == "Acknowledged" and a.acknowledged_by
-        assert [e.event_type for e in a.events][:2] == ["created", "state_change"]
+        event_types = [e.event_type for e in a.events]
+        assert event_types[0] == "created"
+        assert "assigned" in event_types
+        assert "state_change" in event_types
 
 
 def test_alerts_page_excludes_resolved_history_even_with_state_query(client, app):
